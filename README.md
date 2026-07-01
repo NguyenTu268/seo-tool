@@ -1,46 +1,47 @@
-# SEO Tool
+# SEO Article Rewriter Tool
 
-This project is a small PHP-based SEO article rewriter frontend with a backend API endpoint.
+This project is a lightweight SEO content tool that helps users rewrite articles with AI while generating keyword suggestions, SEO metadata, and an SEO checklist. It is designed for bloggers, content marketers, and website owners who want faster content optimization workflows.
 
-## Deployment options
+## Live Demo
 
-### 1. GitHub Pages (frontend only)
-GitHub Pages can host the static frontend files, but this project cannot run its PHP backend there.
+Try the live version here:
+- https://primereviewnow.com/
 
-Why:
-- The app uses PHP files in the `api/` and `includes/` folders.
-- GitHub Pages only serves static files such as HTML, CSS, and JavaScript.
+## What this tool does
 
-### 2. Recommended setup
-Use GitHub Pages for the frontend and deploy the PHP backend to a host that supports PHP, such as:
-- Render
-- Railway
-- Fly.io
-- InfinityFree
-- Hostinger / cPanel / VPS
+- Paste an existing article and rewrite it into SEO-friendly content
+- Generate a focus keyword and secondary keywords
+- Provide keyword reasoning and SEO recommendations
+- Create SEO title, meta description, and URL slug suggestions
+- Show a basic SEO checklist for the rewritten article
+- Support rich text input with images for content reuse
 
-Then set:
-- `APP_API_BASE_URL=https://your-backend-url`
+## Tech Stack
 
-### 3. GitHub repository
-1. Create a new repository on GitHub.
-2. Push the project:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit"
-   git branch -M main
-   git remote add origin https://github.com/your-username/your-repo.git
-   git push -u origin main
-   ```
-3. Enable GitHub Pages in the repository settings.
-4. Choose the `main` branch and the root folder.
+- PHP for the backend API
+- Vanilla JavaScript for the frontend experience
+- HTML/CSS for the user interface
+- OpenRouter API for AI-powered rewriting and keyword generation
 
-### 4. Backend requirement
-To make the rewrite feature work, the server must expose:
-- `/api/rewrite.php`
-- and the PHP runtime must have access to the `OPENROUTER_API_KEY` environment variable.
+## Project Structure
 
-## Notes
-- The frontend now uses relative paths so it can work better from a subpath.
-- The app expects the backend URL to be configured via the `APP_API_BASE_URL` environment variable when hosted separately.
+- index.php / index.html: main frontend entry point
+- api/: PHP endpoints for rewriting and usage checks
+- includes/: shared PHP logic for environment loading, API calls, and SEO analysis
+- static/: frontend JavaScript and styles
+
+## Local Development
+
+1. Place the project in a PHP-enabled local server environment.
+2. Make sure the environment variable OPENROUTER_API_KEY is set.
+3. Open the app in your browser and start rewriting content.
+
+## Deployment Notes
+
+- GitHub Pages can host the frontend static files.
+- The rewrite feature requires a working PHP backend with the OpenRouter API key configured.
+- For full functionality, deploy the backend to a host such as Render, Railway, or another PHP-compatible platform.
+
+## License
+
+This project is for personal and educational use unless otherwise stated.
