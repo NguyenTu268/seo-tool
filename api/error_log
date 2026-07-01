@@ -1,0 +1,3539 @@
+[29-May-2026 03:22:53 UTC] [ENV] Loaded .env file. Key present: YES
+[29-May-2026 03:23:01 UTC] [ENV] Loaded .env file. Key present: YES
+[29-May-2026 03:23:15 UTC] [ENV] Loaded .env file. Key present: YES
+[29-May-2026 03:23:15 UTC] [DEBUG] Found 0 images in input
+[29-May-2026 03:23:15 UTC] [DEBUG] Generating keywords...
+[29-May-2026 03:23:16 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "AI subscription aggregator",
+  "secondary_keywords": [
+    "i10X.ai review",
+    "AI platform consolidation",
+    "manage AI subscriptions"
+  ],
+  "keyword_reasoning": "P
+[29-May-2026 03:23:16 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[29-May-2026 03:23:25 UTC] [DEBUG] Got response (6162 chars)
+[29-May-2026 03:23:25 UTC] [ENV] Loaded .env file. Key present: YES
+[29-May-2026 03:23:41 UTC] [ENV] Loaded .env file. Key present: YES
+[29-May-2026 03:24:21 UTC] [ENV] Loaded .env file. Key present: YES
+[29-May-2026 03:24:21 UTC] [DEBUG] Found 0 images in input
+[29-May-2026 03:24:21 UTC] [DEBUG] Generating keywords...
+[29-May-2026 03:24:22 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "AI subscription aggregator",
+  "secondary_keywords": [
+    "i10X.ai review",
+    "AI workflow platform",
+    "consolidate AI tools"
+  ],
+  "keyword_reasoning": "People wo
+[29-May-2026 03:24:22 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[29-May-2026 03:24:29 UTC] [DEBUG] Got response (5828 chars)
+[29-May-2026 03:24:30 UTC] [ENV] Loaded .env file. Key present: YES
+[29-May-2026 03:31:35 UTC] [ENV] Loaded .env file. Key present: YES
+[29-May-2026 03:31:42 UTC] [ENV] Loaded .env file. Key present: YES
+[29-May-2026 03:31:42 UTC] [DEBUG] Found 0 images in input
+[29-May-2026 03:31:42 UTC] [DEBUG] Generating keywords...
+[29-May-2026 03:31:44 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "AI subscription aggregator",
+  "secondary_keywords": [
+    "i10X.ai review",
+    "AI tool consolidation",
+    "manage AI subscriptions",
+    "affordable AI tools",
+    "A
+[29-May-2026 03:31:44 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[29-May-2026 03:31:51 UTC] [DEBUG] Got response (5976 chars)
+[29-May-2026 03:31:51 UTC] [ENV] Loaded .env file. Key present: YES
+[29-May-2026 08:47:07 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:04:29 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:07:28 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:07:28 UTC] [DEBUG] Found 4 images in input
+[30-May-2026 02:07:28 UTC] [DEBUG] Generating keywords...
+[30-May-2026 02:07:30 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Wondershare software review",
+  "secondary_keywords": [
+    "easy video editing software",
+    "affordable PDF editor",
+    "simple creative software"
+  ],
+  "keyword_rea
+[30-May-2026 02:07:30 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 02:07:38 UTC] [DEBUG] Got response (6303 chars)
+[30-May-2026 02:07:38 UTC] [DEBUG] Inserted 4 images into output
+[30-May-2026 02:07:50 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:07:50 UTC] [DEBUG] Found 4 images in input
+[30-May-2026 02:07:50 UTC] [DEBUG] Generating keywords...
+[30-May-2026 02:07:51 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Wondershare software review",
+  "secondary_keywords": [
+    "easy video editing software",
+    "affordable PDF editor",
+    "simple creative software"
+  ],
+  "keyword_rea
+[30-May-2026 02:07:51 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 02:08:01 UTC] [DEBUG] Got response (6445 chars)
+[30-May-2026 02:08:10 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:08:10 UTC] [DEBUG] Found 4 images in input
+[30-May-2026 02:08:10 UTC] [DEBUG] Generating keywords...
+[30-May-2026 02:08:11 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Wondershare software review",
+  "secondary_keywords": [
+    "easy video editing software",
+    "affordable PDF editor",
+    "simple creative software"
+  ],
+  "keyword_rea
+[30-May-2026 02:08:11 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 02:08:18 UTC] [DEBUG] Got response (5210 chars)
+[30-May-2026 02:08:18 UTC] [DEBUG] Inserted 4 images into output
+[30-May-2026 02:08:18 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:12:16 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:12:16 UTC] [DEBUG] Found 7 images in input
+[30-May-2026 02:12:16 UTC] [DEBUG] Generating keywords...
+[30-May-2026 02:12:17 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "KrispCall review",
+  "secondary_keywords": [
+    "virtual phone number",
+    "cloud telephony",
+    "remote team phone system"
+  ],
+  "keyword_reasoning": "People would s
+[30-May-2026 02:12:17 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 02:12:27 UTC] [DEBUG] Got response (6589 chars)
+[30-May-2026 02:12:27 UTC] [DEBUG] Inserted 7 images into output
+[30-May-2026 02:12:27 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:20:18 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:20:18 UTC] [DEBUG] Found 5 images in input
+[30-May-2026 02:20:18 UTC] [DEBUG] Generating keywords...
+[30-May-2026 02:20:19 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "CloudCone VPS review",
+  "secondary_keywords": [
+    "cheap VPS hosting",
+    "low-cost cloud server",
+    "budget VPS"
+  ],
+  "keyword_reasoning": "People would search f
+[30-May-2026 02:20:19 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 02:20:27 UTC] [DEBUG] Got response (5824 chars)
+[30-May-2026 02:20:27 UTC] [DEBUG] Inserted 5 images into output
+[30-May-2026 02:20:27 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:24:15 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:24:15 UTC] [DEBUG] Found 10 images in input
+[30-May-2026 02:24:15 UTC] [DEBUG] Generating keywords...
+[30-May-2026 02:24:17 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Kohler product review",
+  "secondary_keywords": [
+    "luxury bathroom fixtures",
+    "smart home plumbing",
+    "premium kitchen faucets",
+    "Kohler durability",
+    "
+[30-May-2026 02:24:17 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 02:24:26 UTC] [DEBUG] Got response (6430 chars)
+[30-May-2026 02:24:26 UTC] [DEBUG] Inserted 10 images into output
+[30-May-2026 02:24:31 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:27:36 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:27:36 UTC] [DEBUG] Found 5 images in input
+[30-May-2026 02:27:36 UTC] [DEBUG] Generating keywords...
+[30-May-2026 02:27:38 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "AI subscription aggregator",
+  "secondary_keywords": [
+    "i10X.ai review",
+    "AI workflow platform",
+    "consolidated AI tools",
+    "AI subscription cost"
+  ],
+  "k
+[30-May-2026 02:27:38 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 02:27:50 UTC] [DEBUG] Got response (7040 chars)
+[30-May-2026 02:27:50 UTC] [DEBUG] Inserted 5 images into output
+[30-May-2026 02:27:51 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:47:12 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:47:12 UTC] [DEBUG] Found 6 images in input
+[30-May-2026 02:47:12 UTC] [DEBUG] Generating keywords...
+[30-May-2026 02:47:13 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Udemy skills review",
+  "secondary_keywords": [
+    "online learning practicality",
+    "career skills Udemy",
+    "Udemy vs traditional education"
+  ],
+  "keyword_reason
+[30-May-2026 02:47:13 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 02:47:22 UTC] [DEBUG] Got response (5853 chars)
+[30-May-2026 02:47:22 UTC] [DEBUG] Inserted 6 images into output
+[30-May-2026 02:47:22 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:53:47 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:53:47 UTC] [DEBUG] Found 6 images in input
+[30-May-2026 02:53:47 UTC] [DEBUG] Generating keywords...
+[30-May-2026 02:53:49 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "ZikeTech Apple Accessories",
+  "secondary_keywords": [
+    "USB4 SSD enclosure",
+    "MagSafe accessories",
+    "Apple ecosystem accessories",
+    "MacBook Pro accessorie
+[30-May-2026 02:53:49 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 02:53:56 UTC] [DEBUG] Got response (5901 chars)
+[30-May-2026 02:54:02 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:54:02 UTC] [DEBUG] Found 6 images in input
+[30-May-2026 02:54:02 UTC] [DEBUG] Generating keywords...
+[30-May-2026 02:54:03 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "ZikeTech Apple accessories",
+  "secondary_keywords": [
+    "USB4 SSD enclosure",
+    "MagSafe accessories",
+    "Apple ecosystem accessories",
+    "premium tech accessori
+[30-May-2026 02:54:03 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 02:54:12 UTC] [DEBUG] Got response (5481 chars)
+[30-May-2026 02:54:12 UTC] [DEBUG] Inserted 6 images into output
+[30-May-2026 02:54:12 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:57:23 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 02:57:23 UTC] [DEBUG] Found 5 images in input
+[30-May-2026 02:57:23 UTC] [DEBUG] Generating keywords...
+[30-May-2026 02:57:24 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Blotato AI review",
+  "secondary_keywords": ["AI content creation", "creator burnout", "social media automation"],
+  "keyword_reasoning": "The article reviews Blotato AI 
+[30-May-2026 02:57:24 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 02:57:32 UTC] [DEBUG] Got response (6342 chars)
+[30-May-2026 02:57:32 UTC] [DEBUG] Inserted 5 images into output
+[30-May-2026 02:57:32 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:04:07 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:04:07 UTC] [DEBUG] Found 8 images in input
+[30-May-2026 03:04:07 UTC] [DEBUG] Generating keywords...
+[30-May-2026 03:04:09 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Flower Knows makeup review",
+  "secondary_keywords": [
+    "fantasy makeup brands",
+    "C-beauty review",
+    "collectible makeup"
+  ],
+  "keyword_reasoning": "People wo
+[30-May-2026 03:04:09 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 03:04:16 UTC] [DEBUG] Got response (4980 chars)
+[30-May-2026 03:04:16 UTC] [DEBUG] Inserted 8 images into output
+[30-May-2026 03:04:16 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:07:03 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:07:03 UTC] [DEBUG] Found 7 images in input
+[30-May-2026 03:07:03 UTC] [DEBUG] Generating keywords...
+[30-May-2026 03:07:05 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "AI voice generator",
+  "secondary_keywords": [
+    "text to speech",
+    "synthetic voice",
+    "LOVO AI review",
+    "AI voiceover"
+  ],
+  "keyword_reasoning": "The arti
+[30-May-2026 03:07:05 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 03:07:12 UTC] [DEBUG] Got response (6114 chars)
+[30-May-2026 03:07:12 UTC] [DEBUG] Inserted 7 images into output
+[30-May-2026 03:07:12 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:11:10 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:11:10 UTC] [DEBUG] Found 8 images in input
+[30-May-2026 03:11:10 UTC] [DEBUG] Generating keywords...
+[30-May-2026 03:11:11 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Talkpal AI review",
+  "secondary_keywords": [
+    "AI language learning",
+    "conversational fluency",
+    "language learning motivation"
+  ],
+  "keyword_reasoning": "Pe
+[30-May-2026 03:11:11 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 03:11:19 UTC] [DEBUG] Got response (6295 chars)
+[30-May-2026 03:11:19 UTC] [DEBUG] Inserted 8 images into output
+[30-May-2026 03:11:19 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:11:35 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:11:35 UTC] [DEBUG] Found 8 images in input
+[30-May-2026 03:11:35 UTC] [DEBUG] Generating keywords...
+[30-May-2026 03:11:36 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Talkpal AI review",
+  "secondary_keywords": [
+    "AI language learning",
+    "conversational fluency",
+    "language learning motivation"
+  ],
+  "keyword_reasoning": "Pe
+[30-May-2026 03:11:36 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 03:11:42 UTC] [DEBUG] Got response (5077 chars)
+[30-May-2026 03:11:42 UTC] [DEBUG] Inserted 8 images into output
+[30-May-2026 03:11:43 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:15:56 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:15:56 UTC] [DEBUG] Found 11 images in input
+[30-May-2026 03:15:56 UTC] [DEBUG] Generating keywords...
+[30-May-2026 03:15:58 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "bike maintenance products",
+  "secondary_keywords": [
+    "Muc-Off review",
+    "cycling maintenance",
+    "expensive bike care"
+  ],
+  "keyword_reasoning": "People would
+[30-May-2026 03:15:58 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 03:16:05 UTC] [DEBUG] Got response (6099 chars)
+[30-May-2026 03:16:05 UTC] [DEBUG] Inserted 11 images into output
+[30-May-2026 03:16:05 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:20:19 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:20:19 UTC] [DEBUG] Found 11 images in input
+[30-May-2026 03:20:19 UTC] [DEBUG] Generating keywords...
+[30-May-2026 03:20:21 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "RefrigiWear workwear review",
+  "secondary_keywords": [
+    "industrial cold weather gear",
+    "freezer workwear",
+    "extreme cold work clothes"
+  ],
+  "keyword_reason
+[30-May-2026 03:20:21 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 03:20:27 UTC] [DEBUG] Got response (5721 chars)
+[30-May-2026 03:20:27 UTC] [DEBUG] Inserted 11 images into output
+[30-May-2026 03:20:27 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:29:08 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:29:08 UTC] [DEBUG] Found 6 images in input
+[30-May-2026 03:29:08 UTC] [DEBUG] Generating keywords...
+[30-May-2026 03:29:10 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Mac of All Trades",
+  "secondary_keywords": [
+    "refurbished Macs",
+    "used MacBooks",
+    "discounted Apple hardware"
+  ],
+  "keyword_reasoning": "People search for 
+[30-May-2026 03:29:10 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 03:29:20 UTC] [DEBUG] Got response (6807 chars)
+[30-May-2026 03:29:20 UTC] [DEBUG] Inserted 6 images into output
+[30-May-2026 03:29:30 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:29:30 UTC] [DEBUG] Found 6 images in input
+[30-May-2026 03:29:30 UTC] [DEBUG] Generating keywords...
+[30-May-2026 03:29:31 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Mac of All Trades",
+  "secondary_keywords": [
+    "refurbished Macs",
+    "used MacBooks",
+    "discounted Apple hardware",
+    "pre-owned Apple devices"
+  ],
+  "keyword_
+[30-May-2026 03:29:31 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 03:29:39 UTC] [DEBUG] Got response (5801 chars)
+[30-May-2026 03:29:39 UTC] [DEBUG] Inserted 6 images into output
+[30-May-2026 03:29:40 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:37:19 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:37:19 UTC] [DEBUG] Found 9 images in input
+[30-May-2026 03:37:19 UTC] [DEBUG] Generating keywords...
+[30-May-2026 03:37:20 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Redodo LiFePO4 batteries",
+  "secondary_keywords": [
+    "lithium RV batteries",
+    "solar power storage",
+    "trolling motor battery"
+  ],
+  "keyword_reasoning": "The 
+[30-May-2026 03:37:20 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 03:37:29 UTC] [DEBUG] Got response (7040 chars)
+[30-May-2026 03:37:29 UTC] [DEBUG] Inserted 9 images into output
+[30-May-2026 03:37:29 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:41:00 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:41:00 UTC] [DEBUG] Found 5 images in input
+[30-May-2026 03:41:00 UTC] [DEBUG] Generating keywords...
+[30-May-2026 03:41:02 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Mighty Networks review",
+  "secondary_keywords": [
+    "creator owned community",
+    "online membership platform",
+    "monetize online community"
+  ],
+  "keyword_reason
+[30-May-2026 03:41:02 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 03:41:09 UTC] [DEBUG] Got response (6974 chars)
+[30-May-2026 03:41:09 UTC] [DEBUG] Inserted 5 images into output
+[30-May-2026 03:41:10 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:44:39 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:44:39 UTC] [DEBUG] Found 10 images in input
+[30-May-2026 03:44:39 UTC] [DEBUG] Generating keywords...
+[30-May-2026 03:44:40 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "YouFibre review",
+  "secondary_keywords": [
+    "full-fibre broadband",
+    "UK internet provider",
+    "high-speed internet"
+  ],
+  "keyword_reasoning": "People would se
+[30-May-2026 03:44:40 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 03:44:47 UTC] [DEBUG] Got response (5559 chars)
+[30-May-2026 03:44:47 UTC] [DEBUG] Inserted 10 images into output
+[30-May-2026 03:44:47 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:53:51 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:53:51 UTC] [DEBUG] Found 8 images in input
+[30-May-2026 03:53:51 UTC] [DEBUG] Generating keywords...
+[30-May-2026 03:53:53 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Hooga Health review",
+  "secondary_keywords": [
+    "red light therapy",
+    "Hooga red light",
+    "red light therapy devices",
+    "Hooga Health"
+  ],
+  "keyword_reason
+[30-May-2026 03:53:53 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 03:54:01 UTC] [DEBUG] Got response (5421 chars)
+[30-May-2026 03:54:01 UTC] [DEBUG] Inserted 8 images into output
+[30-May-2026 03:54:01 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:56:55 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 03:56:55 UTC] [DEBUG] Found 8 images in input
+[30-May-2026 03:56:55 UTC] [DEBUG] Generating keywords...
+[30-May-2026 03:56:57 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "comfortable walking shoes",
+  "secondary_keywords": [
+    "ergonomic footwear",
+    "ecco shoes review",
+    "best shoes for travel"
+  ],
+  "keyword_reasoning": "People s
+[30-May-2026 03:56:57 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 03:57:05 UTC] [DEBUG] Got response (5378 chars)
+[30-May-2026 03:57:05 UTC] [DEBUG] Inserted 8 images into output
+[30-May-2026 03:57:05 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:00:49 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:00:49 UTC] [DEBUG] Found 10 images in input
+[30-May-2026 04:00:49 UTC] [DEBUG] Generating keywords...
+[30-May-2026 04:00:50 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "AMOTOPART motorcycle parts",
+  "secondary_keywords": [
+    "aftermarket motorcycle fairings",
+    "motorcycle replacement parts",
+    "online motorcycle parts"
+  ],
+  "ke
+[30-May-2026 04:00:50 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 04:00:59 UTC] [DEBUG] Got response (6802 chars)
+[30-May-2026 04:00:59 UTC] [DEBUG] Inserted 10 images into output
+[30-May-2026 04:01:11 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:01:11 UTC] [DEBUG] Found 10 images in input
+[30-May-2026 04:01:11 UTC] [DEBUG] Generating keywords...
+[30-May-2026 04:01:12 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "AMOTOPART motorcycle parts",
+  "secondary_keywords": [
+    "aftermarket motorcycle fairings",
+    "motorcycle replacement parts",
+    "online motorcycle parts"
+  ],
+  "ke
+[30-May-2026 04:01:12 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 04:01:19 UTC] [DEBUG] Got response (5611 chars)
+[30-May-2026 04:01:19 UTC] [DEBUG] Inserted 10 images into output
+[30-May-2026 04:01:19 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:05:18 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:05:18 UTC] [DEBUG] Found 12 images in input
+[30-May-2026 04:05:18 UTC] [DEBUG] Generating keywords...
+[30-May-2026 04:05:20 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "SwitchBot smart home",
+  "secondary_keywords": [
+    "smart home retrofit",
+    "easy smart home",
+    "smart home no installation"
+  ],
+  "keyword_reasoning": "People wo
+[30-May-2026 04:05:20 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 04:05:28 UTC] [DEBUG] Got response (5240 chars)
+[30-May-2026 04:05:28 UTC] [DEBUG] Inserted 12 images into output
+[30-May-2026 04:05:28 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:05:56 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:05:56 UTC] [DEBUG] Found 12 images in input
+[30-May-2026 04:05:56 UTC] [DEBUG] Generating keywords...
+[30-May-2026 04:05:57 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "SwitchBot smart home",
+  "secondary_keywords": [
+    "retrofit smart home",
+    "smart home convenience",
+    "easy smart home automation",
+    "smart home for renters"
+ 
+[30-May-2026 04:05:57 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 04:06:05 UTC] [DEBUG] Got response (5423 chars)
+[30-May-2026 04:06:05 UTC] [DEBUG] Inserted 12 images into output
+[30-May-2026 04:06:05 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:11:16 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:11:16 UTC] [DEBUG] Found 6 images in input
+[30-May-2026 04:11:16 UTC] [DEBUG] Generating keywords...
+[30-May-2026 04:11:18 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Planify Pro review",
+  "secondary_keywords": [
+    "productivity app",
+    "task management",
+    "workflow planning",
+    "organization tools"
+  ],
+  "keyword_reasoning"
+[30-May-2026 04:11:18 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 04:11:26 UTC] [DEBUG] Got response (6694 chars)
+[30-May-2026 04:11:26 UTC] [DEBUG] Inserted 6 images into output
+[30-May-2026 04:11:26 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:15:35 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:15:35 UTC] [DEBUG] Found 5 images in input
+[30-May-2026 04:15:35 UTC] [DEBUG] Generating keywords...
+[30-May-2026 04:15:36 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "StealthGPT review",
+  "secondary_keywords": [
+    "AI humanization tools",
+    "undetectable AI writing"
+  ],
+  "keyword_reasoning": "People would search 'StealthGPT revi
+[30-May-2026 04:15:36 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 04:15:44 UTC] [DEBUG] Got response (6197 chars)
+[30-May-2026 04:15:44 UTC] [DEBUG] Inserted 5 images into output
+[30-May-2026 04:15:44 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:19:11 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:19:11 UTC] [DEBUG] Found 7 images in input
+[30-May-2026 04:19:11 UTC] [DEBUG] Generating keywords...
+[30-May-2026 04:19:12 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "minimalist jewelry meaning",
+  "secondary_keywords": [
+    "nautical rope bracelet",
+    "symbolic knot jewelry",
+    "everyday wearable accessories"
+  ],
+  "keyword_reas
+[30-May-2026 04:19:12 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 04:19:20 UTC] [DEBUG] Got response (5725 chars)
+[30-May-2026 04:19:20 UTC] [DEBUG] Inserted 7 images into output
+[30-May-2026 04:19:20 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:22:29 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:22:29 UTC] [DEBUG] Found 4 images in input
+[30-May-2026 04:22:29 UTC] [DEBUG] Generating keywords...
+[30-May-2026 04:22:31 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "SUNLU filament review",
+  "secondary_keywords": [
+    "best 3D printing filament",
+    "reliable 3D filament",
+    "3D printing material quality",
+    "filament dryer rev
+[30-May-2026 04:22:31 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 04:22:40 UTC] [DEBUG] Got response (7129 chars)
+[30-May-2026 04:22:40 UTC] [DEBUG] Inserted 4 images into output
+[30-May-2026 04:22:40 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:26:30 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:26:30 UTC] [DEBUG] Found 5 images in input
+[30-May-2026 04:26:30 UTC] [DEBUG] Generating keywords...
+[30-May-2026 04:26:32 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "GEPRC FPV Drones",
+  "secondary_keywords": [
+    "FPV freestyle drones",
+    "cinematic FPV",
+    "racing drone build",
+    "long range FPV drone"
+  ],
+  "keyword_reasoni
+[30-May-2026 04:26:32 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 04:26:41 UTC] [DEBUG] Got response (6680 chars)
+[30-May-2026 04:26:41 UTC] [DEBUG] Inserted 5 images into output
+[30-May-2026 04:26:52 UTC] [ENV] Loaded .env file. Key present: YES
+[30-May-2026 04:26:52 UTC] [DEBUG] Found 5 images in input
+[30-May-2026 04:26:52 UTC] [DEBUG] Generating keywords...
+[30-May-2026 04:26:53 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "GEPRC FPV Drones",
+  "secondary_keywords": [
+    "FPV drone review",
+    "Best FPV drone",
+    "Freestyle FPV drone",
+    "Cinematic FPV drone"
+  ],
+  "keyword_reasoning"
+[30-May-2026 04:26:53 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[30-May-2026 04:27:02 UTC] [DEBUG] Got response (6264 chars)
+[30-May-2026 04:27:02 UTC] [DEBUG] Inserted 5 images into output
+[30-May-2026 04:27:02 UTC] [ENV] Loaded .env file. Key present: YES
+[31-May-2026 15:19:39 UTC] [ENV] Loaded .env file. Key present: YES
+[31-May-2026 16:20:45 UTC] [ENV] Loaded .env file. Key present: YES
+[31-May-2026 16:30:09 UTC] [ENV] Loaded .env file. Key present: YES
+[31-May-2026 18:45:56 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 00:36:20 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 00:38:35 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 00:38:35 UTC] [DEBUG] Found 4 images in input
+[01-Jun-2026 00:38:35 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 00:38:36 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "AI app builder",
+  "secondary_keywords": [
+    "no-code app development",
+    "autonomous software development",
+    "AI coding tools"
+  ],
+  "keyword_reasoning": "People
+[01-Jun-2026 00:38:36 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 00:38:43 UTC] [DEBUG] Got response (6692 chars)
+[01-Jun-2026 00:38:43 UTC] [DEBUG] Inserted 4 images into output
+[01-Jun-2026 00:38:43 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 00:46:12 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 00:46:12 UTC] [DEBUG] Found 11 images in input
+[01-Jun-2026 00:46:12 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 00:46:13 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "MelGeek keyboard review",
+  "secondary_keywords": [
+    "custom mechanical keyboard",
+    "enthusiast keyboard",
+    "retro keyboard design"
+  ],
+  "keyword_reasoning": "
+[01-Jun-2026 00:46:13 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 00:46:20 UTC] [DEBUG] Got response (5605 chars)
+[01-Jun-2026 00:46:20 UTC] [DEBUG] Inserted 11 images into output
+[01-Jun-2026 00:46:20 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 00:51:46 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 00:53:19 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 00:53:19 UTC] [DEBUG] Found 11 images in input
+[01-Jun-2026 00:53:19 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 00:53:21 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "MelGeek keyboard review",
+  "secondary_keywords": [
+    "custom mechanical keyboard",
+    "enthusiast keyboard",
+    "retro keyboard design",
+    "keyboard as lifestyle"
+
+[01-Jun-2026 00:53:21 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 00:53:28 UTC] [DEBUG] Got response (5890 chars)
+[01-Jun-2026 00:53:28 UTC] [DEBUG] Inserted 11 images into output
+[01-Jun-2026 00:53:28 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 00:56:20 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 00:56:20 UTC] [DEBUG] Found 6 images in input
+[01-Jun-2026 00:56:20 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 00:56:21 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Chill Subs review",
+  "secondary_keywords": [
+    "literary magazine submission",
+    "writing submission tracker"
+  ],
+  "keyword_reasoning": "People would search 'Chill
+[01-Jun-2026 00:56:21 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 00:56:28 UTC] [DEBUG] Got response (6241 chars)
+[01-Jun-2026 00:56:28 UTC] [DEBUG] Inserted 6 images into output
+[01-Jun-2026 00:56:28 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 00:59:00 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 00:59:00 UTC] [DEBUG] Found 7 images in input
+[01-Jun-2026 00:59:00 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 00:59:02 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "AeroBand review",
+  "secondary_keywords": [
+    "smart musical instruments",
+    "digital drumming",
+    "portable music learning"
+  ],
+  "keyword_reasoning": "People wou
+[01-Jun-2026 00:59:02 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 00:59:09 UTC] [DEBUG] Got response (5573 chars)
+[01-Jun-2026 00:59:09 UTC] [DEBUG] Inserted 7 images into output
+[01-Jun-2026 00:59:09 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:02:05 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:02:05 UTC] [DEBUG] Found 2 images in input
+[01-Jun-2026 01:02:05 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 01:02:06 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Procolored printer review",
+  "secondary_keywords": [
+    "DTF printer for small business",
+    "UV printer review",
+    "custom merchandise printing"
+  ],
+  "keyword_rea
+[01-Jun-2026 01:02:06 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 01:02:14 UTC] [DEBUG] Got response (6785 chars)
+[01-Jun-2026 01:02:37 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:02:37 UTC] [DEBUG] Found 2 images in input
+[01-Jun-2026 01:02:37 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 01:02:38 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Procolored printer review",
+  "secondary_keywords": [
+    "DTF printer for small business",
+    "UV printer review",
+    "custom merchandise printing"
+  ],
+  "keyword_rea
+[01-Jun-2026 01:02:38 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 01:02:45 UTC] [DEBUG] Got response (6825 chars)
+[01-Jun-2026 01:02:45 UTC] [DEBUG] Inserted 2 images into output
+[01-Jun-2026 01:02:46 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:04:58 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:04:58 UTC] [DEBUG] Found 7 images in input
+[01-Jun-2026 01:04:58 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 01:05:00 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Shokz open-ear headphones",
+  "secondary_keywords": [
+    "bone conduction headphones",
+    "situational awareness audio",
+    "headphones for running",
+    "safe headpho
+[01-Jun-2026 01:05:00 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 01:05:07 UTC] [DEBUG] Got response (5885 chars)
+[01-Jun-2026 01:05:07 UTC] [DEBUG] Inserted 7 images into output
+[01-Jun-2026 01:05:08 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:08:12 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:08:12 UTC] [DEBUG] Found 4 images in input
+[01-Jun-2026 01:08:12 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 01:08:13 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "DHgate review",
+  "secondary_keywords": ["DHgate legit", "DHgate quality", "DHgate alternatives"],
+  "keyword_reasoning": "People would search 'DHgate review' to understa
+[01-Jun-2026 01:08:13 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 01:08:22 UTC] [DEBUG] Got response (6408 chars)
+[01-Jun-2026 01:08:22 UTC] [DEBUG] Inserted 4 images into output
+[01-Jun-2026 01:08:22 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:10:24 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:10:24 UTC] [DEBUG] Found 5 images in input
+[01-Jun-2026 01:10:24 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 01:10:26 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Helium 10 Cerebro review",
+  "secondary_keywords": [
+    "Amazon keyword research tool",
+    "reverse ASIN lookup",
+    "Amazon competitor analysis"
+  ],
+  "keyword_reaso
+[01-Jun-2026 01:10:26 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 01:10:33 UTC] [DEBUG] Got response (6756 chars)
+[01-Jun-2026 01:10:33 UTC] [DEBUG] Inserted 5 images into output
+[01-Jun-2026 01:10:33 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:13:17 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:13:17 UTC] [DEBUG] Found 5 images in input
+[01-Jun-2026 01:13:17 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 01:13:19 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Happy Scribe review",
+  "secondary_keywords": [
+    "AI transcription software",
+    "transcription accuracy",
+    "subtitle generation"
+  ],
+  "keyword_reasoning": "Peop
+[01-Jun-2026 01:13:19 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 01:13:25 UTC] [DEBUG] Got response (5544 chars)
+[01-Jun-2026 01:13:25 UTC] [DEBUG] Inserted 5 images into output
+[01-Jun-2026 01:13:25 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:18:19 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:18:19 UTC] [DEBUG] Found 6 images in input
+[01-Jun-2026 01:18:19 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 01:18:20 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Zendure power station review",
+  "secondary_keywords": [
+    "portable power station",
+    "backup battery",
+    "solar generator",
+    "home energy storage",
+    "emerge
+[01-Jun-2026 01:18:20 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 01:18:29 UTC] [DEBUG] Got response (7762 chars)
+[01-Jun-2026 01:18:29 UTC] [DEBUG] Inserted 6 images into output
+[01-Jun-2026 01:18:41 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:18:41 UTC] [DEBUG] Found 6 images in input
+[01-Jun-2026 01:18:41 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 01:18:42 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Zendure power station review",
+  "secondary_keywords": [
+    "portable power station",
+    "backup battery",
+    "solar generator",
+    "home energy storage",
+    "off-gr
+[01-Jun-2026 01:18:42 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 01:18:50 UTC] [DEBUG] Got response (6504 chars)
+[01-Jun-2026 01:18:50 UTC] [DEBUG] Inserted 6 images into output
+[01-Jun-2026 01:18:50 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:26:10 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:26:10 UTC] [DEBUG] Found 5 images in input
+[01-Jun-2026 01:26:10 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 01:26:12 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "SilkSilky review",
+  "secondary_keywords": [
+    "luxury silk pajamas",
+    "silk bedding review"
+  ],
+  "keyword_reasoning": "People would search for this to find out if
+[01-Jun-2026 01:26:12 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 01:26:19 UTC] [DEBUG] Got response (5686 chars)
+[01-Jun-2026 01:26:19 UTC] [DEBUG] Inserted 5 images into output
+[01-Jun-2026 01:26:19 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:30:56 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:30:56 UTC] [DEBUG] Found 6 images in input
+[01-Jun-2026 01:30:56 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 01:30:57 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Preply language learning review",
+  "secondary_keywords": [
+    "Preply vs Duolingo",
+    "online language tutor",
+    "improve conversational skills"
+  ],
+  "keyword_rea
+[01-Jun-2026 01:30:57 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 01:31:05 UTC] [DEBUG] Got response (5513 chars)
+[01-Jun-2026 01:31:05 UTC] [DEBUG] Inserted 6 images into output
+[01-Jun-2026 01:31:05 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:39:05 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:39:05 UTC] [DEBUG] Found 8 images in input
+[01-Jun-2026 01:39:05 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 01:39:06 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "FatJoe SEO review",
+  "secondary_keywords": [
+    "SEO outsourcing",
+    "white label SEO",
+    "SEO fulfillment services",
+    "FatJoe pricing",
+    "FatJoe alternatives
+[01-Jun-2026 01:39:06 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 01:39:16 UTC] [DEBUG] Got response (8250 chars)
+[01-Jun-2026 01:39:16 UTC] [DEBUG] Inserted 8 images into output
+[01-Jun-2026 01:39:16 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:45:23 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 01:45:23 UTC] [DEBUG] Found 9 images in input
+[01-Jun-2026 01:45:23 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 01:45:24 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "AI website builder",
+  "secondary_keywords": [
+    "Wegic AI review",
+    "conversational website design",
+    "no-code website AI"
+  ],
+  "keyword_reasoning": "People wo
+[01-Jun-2026 01:45:24 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 01:45:32 UTC] [DEBUG] Got response (5698 chars)
+[01-Jun-2026 01:45:32 UTC] [DEBUG] Inserted 9 images into output
+[01-Jun-2026 01:45:32 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 02:57:11 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 02:57:11 UTC] [DEBUG] Found 8 images in input
+[01-Jun-2026 02:57:11 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 02:57:12 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Cigman laser level review",
+  "secondary_keywords": [
+    "Cigman tools",
+    "best laser level for DIY",
+    "affordable laser level",
+    "green line laser level"
+  ],
+
+[01-Jun-2026 02:57:12 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 02:57:20 UTC] [DEBUG] Got response (6018 chars)
+[01-Jun-2026 02:57:20 UTC] [DEBUG] Inserted 8 images into output
+[01-Jun-2026 02:57:20 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:04:20 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:05:46 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:05:46 UTC] [DEBUG] Found 8 images in input
+[01-Jun-2026 03:05:46 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 03:05:48 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Cigman laser level review",
+  "secondary_keywords": [
+    "affordable laser level",
+    "DIY laser level",
+    "green beam laser level",
+    "Cigman measurement tools"
+  
+[01-Jun-2026 03:05:48 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 03:05:55 UTC] [DEBUG] Got response (5776 chars)
+[01-Jun-2026 03:05:55 UTC] [DEBUG] Inserted 8 images into output
+[01-Jun-2026 03:05:55 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:06:47 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:06:47 UTC] [DEBUG] Found 6 images in input
+[01-Jun-2026 03:06:47 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 03:06:49 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Round Edge Gear review",
+  "secondary_keywords": [
+    "best gun case",
+    "durable firearm storage",
+    "firearm protection case"
+  ],
+  "keyword_reasoning": "People w
+[01-Jun-2026 03:06:49 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 03:06:59 UTC] [DEBUG] Got response (6890 chars)
+[01-Jun-2026 03:06:59 UTC] [DEBUG] Inserted 6 images into output
+[01-Jun-2026 03:06:59 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:09:50 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:09:50 UTC] [DEBUG] Found 4 images in input
+[01-Jun-2026 03:09:50 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 03:09:52 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "AI humanizer review",
+  "secondary_keywords": [
+    "StealthWriter review",
+    "undetectable AI writing",
+    "AI detection bypass",
+    "humanize AI text"
+  ],
+  "keywo
+[01-Jun-2026 03:09:52 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 03:10:01 UTC] [DEBUG] Got response (6058 chars)
+[01-Jun-2026 03:10:01 UTC] [DEBUG] Inserted 4 images into output
+[01-Jun-2026 03:10:01 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:12:48 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:12:48 UTC] [DEBUG] Found 21 images in input
+[01-Jun-2026 03:12:48 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 03:12:50 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Lopesan resort review",
+  "secondary_keywords": [
+    "Lopesan hotels",
+    "immersive resorts"
+  ],
+  "keyword_reasoning": "People would search for 'Lopesan resort revie
+[01-Jun-2026 03:12:50 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 03:12:58 UTC] [DEBUG] Got response (7309 chars)
+[01-Jun-2026 03:12:58 UTC] [DEBUG] Inserted 21 images into output
+[01-Jun-2026 03:12:59 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:23:40 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:23:40 UTC] [DEBUG] Found 5 images in input
+[01-Jun-2026 03:23:40 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 03:23:42 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Huion tablet review",
+  "secondary_keywords": [
+    "affordable pen display",
+    "digital art tablet",
+    "Huion vs Wacom"
+  ],
+  "keyword_reasoning": "People would sea
+[01-Jun-2026 03:23:42 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 03:23:48 UTC] [DEBUG] Got response (5541 chars)
+[01-Jun-2026 03:23:48 UTC] [DEBUG] Inserted 5 images into output
+[01-Jun-2026 03:23:48 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:29:14 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:29:14 UTC] [DEBUG] Found 21 images in input
+[01-Jun-2026 03:29:14 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 03:29:16 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Beatbot pool cleaner review",
+  "secondary_keywords": [
+    "robotic pool cleaner",
+    "smart pool cleaner",
+    "pool cleaning robot review",
+    "premium pool cleaner"
+[01-Jun-2026 03:29:16 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 03:29:23 UTC] [DEBUG] Got response (4960 chars)
+[01-Jun-2026 03:29:23 UTC] [DEBUG] Inserted 21 images into output
+[01-Jun-2026 03:29:23 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:29:48 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:29:48 UTC] [DEBUG] Found 21 images in input
+[01-Jun-2026 03:29:48 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 03:29:50 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Beatbot pool cleaner",
+  "secondary_keywords": [
+    "robotic pool cleaner review",
+    "smart pool cleaner",
+    "premium pool robot",
+    "pool cleaning robot"
+  ],
+  "
+[01-Jun-2026 03:29:50 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 03:29:57 UTC] [DEBUG] Got response (5846 chars)
+[01-Jun-2026 03:29:57 UTC] [DEBUG] Inserted 21 images into output
+[01-Jun-2026 03:29:57 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:36:51 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:36:51 UTC] [DEBUG] Found 21 images in input
+[01-Jun-2026 03:36:51 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 03:36:53 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "GetBrick review",
+  "secondary_keywords": [
+    "fractional real estate investing",
+    "real estate investing app",
+    "alternatives to buying property"
+  ],
+  "keyword
+[01-Jun-2026 03:36:53 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 03:36:59 UTC] [DEBUG] Got response (5654 chars)
+[01-Jun-2026 03:36:59 UTC] [DEBUG] Inserted 21 images into output
+[01-Jun-2026 03:36:59 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:37 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:39 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:39 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:39 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:39 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:39 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:40 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:42 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:42 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:42 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:43 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:43 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:43 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:44 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:45 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:45 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:45 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:45 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:45 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:45 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:45 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:46 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:46 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:46 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:46 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:46 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:37:47 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:39:31 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:39:38 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:39:38 UTC] [DEBUG] Found 21 images in input
+[01-Jun-2026 03:39:38 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 03:39:39 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "GetBrick review",
+  "secondary_keywords": [
+    "fractional real estate investing",
+    "real estate investing app"
+  ],
+  "keyword_reasoning": "People would search 'GetB
+[01-Jun-2026 03:39:39 UTC] [DEBUG] Sending article (4960 chars) to rewrite...
+[01-Jun-2026 03:39:46 UTC] [DEBUG] Got response (5546 chars)
+[01-Jun-2026 03:39:46 UTC] [DEBUG] Inserted 21 images into output
+[01-Jun-2026 03:39:46 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:42:50 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 03:42:50 UTC] [DEBUG] Found 18 images in input
+[01-Jun-2026 03:42:50 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 03:42:51 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Luxiaojun equipment review",
+  "secondary_keywords": [
+    "Olympic weightlifting equipment",
+    "best weightlifting barbell",
+    "durable fitness equipment",
+    "Lu X
+[01-Jun-2026 03:42:51 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 03:42:59 UTC] [DEBUG] Got response (6111 chars)
+[01-Jun-2026 03:42:59 UTC] [DEBUG] Inserted 18 images into output
+[01-Jun-2026 03:42:59 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 04:18:43 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 04:19:02 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 04:19:51 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 04:19:51 UTC] [DEBUG] Found 3 images in input
+[01-Jun-2026 04:19:51 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 04:19:52 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "XFunded prop firm review",
+  "secondary_keywords": [
+    "funded trading accounts",
+    "prop firm no time limit"
+  ],
+  "keyword_reasoning": "People would search for thi
+[01-Jun-2026 04:19:52 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 04:20:00 UTC] [DEBUG] Got response (6566 chars)
+[01-Jun-2026 04:20:00 UTC] [DEBUG] Inserted 3 images into output
+[01-Jun-2026 04:20:00 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 06:38:06 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 06:38:06 UTC] [DEBUG] Found 6 images in input
+[01-Jun-2026 06:38:06 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 06:38:08 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Dowinx gaming chair review",
+  "secondary_keywords": [
+    "comfortable gaming chair",
+    "gaming chair with footrest",
+    "ergonomic gaming chair"
+  ],
+  "keyword_reas
+[01-Jun-2026 06:38:08 UTC] [DEBUG] Sending article (5014 chars) to rewrite...
+[01-Jun-2026 06:38:10 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 06:38:16 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 06:38:16 UTC] [DEBUG] Found 6 images in input
+[01-Jun-2026 06:38:16 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 06:38:17 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Dowinx gaming chair review",
+  "secondary_keywords": [
+    "comfortable gaming chair",
+    "gaming chair with footrest"
+  ],
+  "keyword_reasoning": "People would search f
+[01-Jun-2026 06:38:17 UTC] [DEBUG] Sending article (5014 chars) to rewrite...
+[01-Jun-2026 06:38:24 UTC] [DEBUG] Got response (5024 chars)
+[01-Jun-2026 06:38:24 UTC] [DEBUG] Inserted 6 images into output
+[01-Jun-2026 06:38:24 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 07:26:48 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 07:26:48 UTC] [DEBUG] Found 3 images in input
+[01-Jun-2026 07:26:48 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 07:26:50 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Spier and Mackay review",
+  "secondary_keywords": [
+    "affordable menswear",
+    "classic menswear brands",
+    "quality suits budget"
+  ],
+  "keyword_reasoning": "Peop
+[01-Jun-2026 07:26:50 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 07:26:58 UTC] [DEBUG] Got response (5123 chars)
+[01-Jun-2026 07:26:58 UTC] [DEBUG] Inserted 3 images into output
+[01-Jun-2026 07:26:58 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 07:34:15 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 07:34:15 UTC] [DEBUG] Found 2 images in input
+[01-Jun-2026 07:34:15 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 07:34:17 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "home gym equipment",
+  "secondary_keywords": [
+    "Bulletproof Fitness Equipment",
+    "home gym isolation exercises"
+  ],
+  "keyword_reasoning": "People would search fo
+[01-Jun-2026 07:34:17 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 07:34:24 UTC] [DEBUG] Got response (4864 chars)
+[01-Jun-2026 07:34:24 UTC] [DEBUG] Inserted 2 images into output
+[01-Jun-2026 07:34:24 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 07:36:51 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 07:36:52 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 07:36:52 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 07:36:54 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 07:36:54 UTC] [DEBUG] Found 2 images in input
+[01-Jun-2026 07:36:54 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 07:36:56 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Holo AI review",
+  "secondary_keywords": [
+    "AI marketing platform",
+    "small business marketing",
+    "content creation AI"
+  ],
+  "keyword_reasoning": "People woul
+[01-Jun-2026 07:36:56 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 07:37:04 UTC] [DEBUG] Got response (5127 chars)
+[01-Jun-2026 07:37:04 UTC] [DEBUG] Inserted 2 images into output
+[01-Jun-2026 07:37:04 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 07:39:22 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 07:39:22 UTC] [DEBUG] Found 2 images in input
+[01-Jun-2026 07:39:22 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 07:39:23 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Merlin AI browser extension",
+  "secondary_keywords": [
+    "AI tab switching",
+    "Merlin AI productivity",
+    "context switching AI"
+  ],
+  "keyword_reasoning": "Peop
+[01-Jun-2026 07:39:23 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 07:39:31 UTC] [DEBUG] Got response (5076 chars)
+[01-Jun-2026 07:39:31 UTC] [DEBUG] Inserted 2 images into output
+[01-Jun-2026 07:39:31 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:02:52 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:02:52 UTC] [DEBUG] Found 3 images in input
+[01-Jun-2026 08:02:52 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 08:02:53 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "used car transparency",
+  "secondary_keywords": ["Carfax alternative", "VinAudit review", "vehicle history report"],
+  "keyword_reasoning": "People would search for this 
+[01-Jun-2026 08:02:53 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 08:03:01 UTC] [DEBUG] Got response (5009 chars)
+[01-Jun-2026 08:03:01 UTC] [DEBUG] Inserted 3 images into output
+[01-Jun-2026 08:03:01 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:11:13 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:11:13 UTC] [DEBUG] Found 3 images in input
+[01-Jun-2026 08:11:13 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 08:11:15 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "ModdedZone controller review",
+  "secondary_keywords": [
+    "custom gaming controller",
+    "competitive gaming hardware",
+    "best PS5 controller",
+    "best Xbox cont
+[01-Jun-2026 08:11:15 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 08:11:22 UTC] [DEBUG] Got response (5227 chars)
+[01-Jun-2026 08:11:22 UTC] [DEBUG] Inserted 3 images into output
+[01-Jun-2026 08:11:22 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:13:54 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:13:54 UTC] [DEBUG] Found 3 images in input
+[01-Jun-2026 08:13:54 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 08:13:56 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "VinAudit review",
+  "secondary_keywords": [
+    "vehicle history report",
+    "Carfax alternative",
+    "used car transparency"
+  ],
+  "keyword_reasoning": "People would 
+[01-Jun-2026 08:13:56 UTC] [DEBUG] Sending article (4048 chars) to rewrite...
+[01-Jun-2026 08:14:01 UTC] [DEBUG] Got response (4561 chars)
+[01-Jun-2026 08:14:01 UTC] [DEBUG] Inserted 3 images into output
+[01-Jun-2026 08:14:01 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:15:41 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:15:41 UTC] [DEBUG] Found 3 images in input
+[01-Jun-2026 08:15:41 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 08:15:43 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "iOS 14 ad tracking impact",
+  "secondary_keywords": [
+    "Facebook ads iOS 14",
+    "Shopify iOS 14 tracking",
+    "App Tracking Transparency",
+    "Conversion tracking 
+[01-Jun-2026 08:15:43 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 08:15:53 UTC] [DEBUG] Got response (7594 chars)
+[01-Jun-2026 08:15:53 UTC] [DEBUG] Inserted 3 images into output
+[01-Jun-2026 08:15:53 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:19:10 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:19:10 UTC] [DEBUG] Found 2 images in input
+[01-Jun-2026 08:19:10 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 08:19:11 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Simube Fanatec accessories",
+  "secondary_keywords": [
+    "Fanatec alternatives",
+    "Sim racing upgrades",
+    "Simube review"
+  ],
+  "keyword_reasoning": "People woul
+[01-Jun-2026 08:19:11 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 08:19:20 UTC] [DEBUG] Got response (5947 chars)
+[01-Jun-2026 08:19:20 UTC] [DEBUG] Inserted 2 images into output
+[01-Jun-2026 08:19:21 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:25:23 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:25:23 UTC] [DEBUG] Found 2 images in input
+[01-Jun-2026 08:25:23 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 08:25:26 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Luminar Neo review",
+  "secondary_keywords": [
+    "AI photo editor",
+    "Skylum Luminar alternative",
+    "Lightroom alternative",
+    "Photoshop alternative",
+    "pho
+[01-Jun-2026 08:25:26 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 08:25:35 UTC] [DEBUG] Got response (5880 chars)
+[01-Jun-2026 08:25:35 UTC] [DEBUG] Inserted 2 images into output
+[01-Jun-2026 08:25:45 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:25:45 UTC] [DEBUG] Found 2 images in input
+[01-Jun-2026 08:25:45 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 08:25:47 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Luminar Neo review",
+  "secondary_keywords": [
+    "AI photo editor",
+    "Skylum Luminar alternative",
+    "Lightroom alternative",
+    "Photoshop alternative"
+  ],
+  "k
+[01-Jun-2026 08:25:47 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 08:25:55 UTC] [DEBUG] Got response (4755 chars)
+[01-Jun-2026 08:25:55 UTC] [DEBUG] Inserted 2 images into output
+[01-Jun-2026 08:25:55 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:48:49 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:48:49 UTC] [DEBUG] Found 2 images in input
+[01-Jun-2026 08:48:49 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 08:48:51 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Soundeo music download",
+  "secondary_keywords": [
+    "electronic music subscription",
+    "DJ music pool",
+    "buy WAV music"
+  ],
+  "keyword_reasoning": "People would
+[01-Jun-2026 08:48:51 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 08:48:59 UTC] [DEBUG] Got response (5659 chars)
+[01-Jun-2026 08:48:59 UTC] [DEBUG] Inserted 2 images into output
+[01-Jun-2026 08:48:59 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:52:10 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:52:10 UTC] [DEBUG] Found 2 images in input
+[01-Jun-2026 08:52:10 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 08:52:12 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Insta360 camera review",
+  "secondary_keywords": [
+    "360 action camera",
+    "immersive content creation",
+    "Insta360 store"
+  ],
+  "keyword_reasoning": "People wou
+[01-Jun-2026 08:52:12 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 08:52:19 UTC] [DEBUG] Got response (5121 chars)
+[01-Jun-2026 08:52:19 UTC] [DEBUG] Inserted 2 images into output
+[01-Jun-2026 08:52:19 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:55:44 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:55:44 UTC] [DEBUG] Found 2 images in input
+[01-Jun-2026 08:55:44 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 08:55:45 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Apos Audio Review",
+  "secondary_keywords": [
+    "audiophile online retailer",
+    "high fidelity audio",
+    "headphone amplifier"
+  ],
+  "keyword_reasoning": "People w
+[01-Jun-2026 08:55:45 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 08:55:53 UTC] [DEBUG] Got response (4654 chars)
+[01-Jun-2026 08:55:53 UTC] [DEBUG] Inserted 2 images into output
+[01-Jun-2026 08:55:53 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:58:03 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 08:58:03 UTC] [DEBUG] Found 3 images in input
+[01-Jun-2026 08:58:03 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 08:58:05 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Easyship review",
+  "secondary_keywords": [
+    "eCommerce shipping platform",
+    "international shipping software",
+    "compare shipping rates"
+  ],
+  "keyword_reasoni
+[01-Jun-2026 08:58:05 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 08:58:12 UTC] [DEBUG] Got response (5977 chars)
+[01-Jun-2026 08:58:12 UTC] [DEBUG] Inserted 3 images into output
+[01-Jun-2026 08:58:12 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 09:02:01 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jun-2026 09:02:01 UTC] [DEBUG] Found 2 images in input
+[01-Jun-2026 09:02:01 UTC] [DEBUG] Generating keywords...
+[01-Jun-2026 09:02:03 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Lash By Maya review",
+  "secondary_keywords": [
+    "eyelash growth serum",
+    "hormone-free lash serum",
+    "vegan lash serum"
+  ],
+  "keyword_reasoning": "People woul
+[01-Jun-2026 09:02:03 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[01-Jun-2026 09:02:11 UTC] [DEBUG] Got response (5592 chars)
+[01-Jun-2026 09:02:11 UTC] [DEBUG] Inserted 2 images into output
+[01-Jun-2026 09:02:11 UTC] [ENV] Loaded .env file. Key present: YES
+[02-Jun-2026 17:30:17 UTC] [ENV] Loaded .env file. Key present: YES
+[03-Jun-2026 14:29:38 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:16:28 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:16:33 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:17:48 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:17:48 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 03:17:48 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 03:18:03 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:18:03 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 03:18:03 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 03:22:21 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:22:21 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 03:22:21 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 03:45:56 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:45:57 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:46:05 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:46:05 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 03:46:05 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 03:50:07 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:50:14 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:50:14 UTC] [DEBUG] Found 0 images in input
+[04-Jun-2026 03:50:14 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 03:50:47 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:50:52 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:50:52 UTC] [DEBUG] Found 0 images in input
+[04-Jun-2026 03:50:52 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 03:51:19 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:51:25 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:51:25 UTC] [DEBUG] Found 0 images in input
+[04-Jun-2026 03:51:25 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 03:51:26 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Hooga red light therapy review",
+  "secondary_keywords": [
+    "Hooga vs Joovv",
+    "affordable red light therapy",
+    "red light therapy cost",
+    "Hooga panel compar
+[04-Jun-2026 03:51:26 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 03:51:35 UTC] [DEBUG] Got response (8754 chars)
+[04-Jun-2026 03:51:35 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:51:42 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:51:42 UTC] [DEBUG] Found 0 images in input
+[04-Jun-2026 03:51:42 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 03:51:47 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Hooga red light therapy review",
+  "secondary_keywords": [
+    "Hooga vs Joovv",
+    "affordable red light therapy",
+    "red light therapy panel comparison",
+    "Hooga 
+[04-Jun-2026 03:51:47 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 03:51:58 UTC] [DEBUG] Got response (10903 chars)
+[04-Jun-2026 03:51:58 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:52:40 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:52:40 UTC] [DEBUG] Found 0 images in input
+[04-Jun-2026 03:52:40 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 03:52:52 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Hooga red light therapy review",
+  "secondary_keywords": [
+    "red light therapy cost comparison",
+    "Hooga vs Joovv",
+    "affordable red light therapy panels",
+    "
+[04-Jun-2026 03:52:52 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 03:52:55 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:53:02 UTC] [DEBUG] Got response (8449 chars)
+[04-Jun-2026 03:53:03 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:53:39 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:53:51 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:53:51 UTC] [DEBUG] Found 0 images in input
+[04-Jun-2026 03:53:51 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 03:53:52 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Hooga red light therapy review",
+  "secondary_keywords": [
+    "red light therapy cost",
+    "Hooga vs Joovv",
+    "affordable red light therapy",
+    "best red light the
+[04-Jun-2026 03:53:52 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 03:54:01 UTC] [DEBUG] Got response (8364 chars)
+[04-Jun-2026 03:54:01 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:57:09 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:57:17 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 03:57:17 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 03:57:17 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 03:57:19 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Hooga red light therapy review",
+  "secondary_keywords": [
+    "red light therapy cost",
+    "Hooga vs Joovv",
+    "affordable red light therapy",
+    "full body red ligh
+[04-Jun-2026 03:57:19 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 03:57:29 UTC] [DEBUG] Got response (7893 chars)
+[04-Jun-2026 03:57:29 UTC] [DEBUG] Inserted 5 images into output
+[04-Jun-2026 03:57:29 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:02:35 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:04:00 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:04:06 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:04:06 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 04:04:06 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 04:04:08 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Hooga red light therapy review",
+  "secondary_keywords": [
+    "red light therapy cost",
+    "Hooga vs Joovv",
+    "affordable red light therapy",
+    "red light therapy 
+[04-Jun-2026 04:04:08 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 04:06:59 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:07:10 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:07:10 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 04:07:10 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 04:07:15 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Hooga red light therapy review",
+  "secondary_keywords": [
+    "red light therapy cost",
+    "Hooga vs Joovv",
+    "affordable red light therapy",
+    "best red light the
+[04-Jun-2026 04:07:15 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 04:07:24 UTC] [DEBUG] Got response (8060 chars)
+[04-Jun-2026 04:07:24 UTC] [DEBUG] Inserted 5 images into output
+[04-Jun-2026 04:07:25 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:07:47 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:10:08 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:10:18 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:10:18 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 04:10:18 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 04:10:20 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Hooga red light therapy review",
+  "secondary_keywords": [
+    "red light therapy cost",
+    "Hooga vs Joovv",
+    "affordable red light therapy",
+    "Hooga red light pa
+[04-Jun-2026 04:10:20 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 04:10:30 UTC] [DEBUG] Got response (7271 chars)
+[04-Jun-2026 04:10:30 UTC] [DEBUG] Inserted 5 images into output
+[04-Jun-2026 04:10:34 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:14:23 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:14:37 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:14:37 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 04:14:37 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 04:14:39 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Hooga red light therapy review",
+  "secondary_keywords": [
+    "red light therapy cost",
+    "Hooga vs Joovv",
+    "affordable red light therapy",
+    "best red light the
+[04-Jun-2026 04:14:39 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 04:14:50 UTC] [DEBUG] Got response (9492 chars)
+[04-Jun-2026 04:14:50 UTC] [DEBUG] Inserted 5 images into output
+[04-Jun-2026 04:14:50 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:16:55 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:18:14 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:18:20 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:18:20 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 04:18:20 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 04:18:21 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Hooga red light therapy review",
+  "secondary_keywords": [
+    "red light therapy cost",
+    "Hooga vs Joovv",
+    "affordable red light therapy device",
+    "best red li
+[04-Jun-2026 04:18:21 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 04:18:31 UTC] [DEBUG] Got response (8372 chars)
+[04-Jun-2026 04:18:31 UTC] [DEBUG] Inserted 5 images into output
+[04-Jun-2026 04:18:31 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:20:12 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:20:20 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:20:20 UTC] [DEBUG] Found 6 images in input
+[04-Jun-2026 04:20:20 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 04:20:22 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Hooga red light therapy review",
+  "secondary_keywords": [
+    "affordable red light therapy",
+    "Hooga vs Joovv",
+    "red light therapy cost",
+    "Hooga red light de
+[04-Jun-2026 04:20:22 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 04:20:30 UTC] [DEBUG] Got response (9096 chars)
+[04-Jun-2026 04:20:30 UTC] [DEBUG] Inserted 6 images into output
+[04-Jun-2026 04:20:30 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:22:59 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:23:21 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:23:21 UTC] [DEBUG] Found 6 images in input
+[04-Jun-2026 04:23:21 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 04:23:22 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Hooga red light therapy review",
+  "secondary_keywords": [
+    "affordable red light therapy",
+    "Hooga vs Joovv",
+    "red light therapy cost",
+    "Hooga red light pa
+[04-Jun-2026 04:23:22 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 04:23:30 UTC] [DEBUG] Got response (8807 chars)
+[04-Jun-2026 04:23:30 UTC] [DEBUG] Inserted 6 images into output
+[04-Jun-2026 04:23:30 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:23:41 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 04:23:41 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 04:23:41 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 04:23:42 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Hooga red light therapy review",
+  "secondary_keywords": [
+    "red light therapy cost",
+    "Hooga vs Joovv",
+    "affordable red light therapy",
+    "red light therapy 
+[04-Jun-2026 04:23:42 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 04:23:52 UTC] [DEBUG] Got response (8051 chars)
+[04-Jun-2026 04:23:52 UTC] [DEBUG] Inserted 5 images into output
+[04-Jun-2026 04:23:52 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 06:34:33 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 06:34:33 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 06:34:33 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 06:34:35 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Collov AI review",
+  "secondary_keywords": [
+    "AI interior design tools",
+    "virtual staging software",
+    "home design AI",
+    "AI room visualizer",
+    "Collov A
+[04-Jun-2026 06:34:35 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 06:34:45 UTC] [DEBUG] Got response (8405 chars)
+[04-Jun-2026 06:34:45 UTC] [DEBUG] Inserted 5 images into output
+[04-Jun-2026 06:34:49 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 06:37:15 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 06:37:15 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 06:37:15 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 06:37:17 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Digital Key Resellers Risks",
+  "secondary_keywords": [
+    "Electronic First review",
+    "cheap game keys problems",
+    "Windows license discount risks",
+    "buying d
+[04-Jun-2026 06:37:17 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 06:37:25 UTC] [DEBUG] Got response (7690 chars)
+[04-Jun-2026 06:37:25 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 06:37:37 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 06:37:37 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 06:37:37 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 06:37:38 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Digital Key Resellers Risks",
+  "secondary_keywords": [
+    "Electronic First review",
+    "cheap game keys problems",
+    "Windows license discount risks",
+    "Is Elect
+[04-Jun-2026 06:37:38 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 06:37:51 UTC] [DEBUG] Got response (10454 chars)
+[04-Jun-2026 06:37:51 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 06:37:51 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 06:40:19 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 06:40:19 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 06:40:19 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 06:40:21 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Revel Nail review",
+  "secondary_keywords": [
+    "at-home dip powder nails",
+    "Revel Nail dip powder system",
+    "Revel Nail vs salon",
+    "best at-home manicure ki
+[04-Jun-2026 06:40:21 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 06:40:30 UTC] [DEBUG] Got response (7536 chars)
+[04-Jun-2026 06:40:30 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 06:40:30 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 06:42:27 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 06:42:27 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 06:42:27 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 06:42:29 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Adalo review",
+  "secondary_keywords": [
+    "no-code app development",
+    "app development cost",
+    "build app without code",
+    "Adalo features",
+    "Adalo pricing
+[04-Jun-2026 06:42:29 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 06:42:43 UTC] [DEBUG] Got response (9894 chars)
+[04-Jun-2026 06:42:43 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 06:42:43 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 06:44:01 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 06:44:46 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 06:44:46 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 06:44:46 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 06:44:48 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Kopy Shopify app review",
+  "secondary_keywords": [
+    "dropshipping product import tool",
+    "AI product page generator",
+    "Shopify dropshipping automation",
+    "K
+[04-Jun-2026 06:44:48 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 06:44:59 UTC] [DEBUG] Got response (9477 chars)
+[04-Jun-2026 06:44:59 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 06:45:02 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 06:47:18 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 06:47:18 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 06:47:18 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 06:47:20 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "AI employee platform",
+  "secondary_keywords": [
+    "Marblism review",
+    "AI for small business",
+    "AI delegation tool",
+    "virtual AI assistant",
+    "automated 
+[04-Jun-2026 06:47:20 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 06:47:32 UTC] [DEBUG] Got response (9738 chars)
+[04-Jun-2026 06:47:32 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 06:47:40 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 06:47:40 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 06:47:40 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 06:47:41 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Marblism AI employees",
+  "secondary_keywords": [
+    "AI automation for small business",
+    "AI workers platform",
+    "delegation AI",
+    "AI for startups",
+    "AI b
+[04-Jun-2026 06:47:41 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 06:47:53 UTC] [DEBUG] Got response (8992 chars)
+[04-Jun-2026 06:47:53 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 06:47:53 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 07:38:47 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 07:38:47 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 07:38:47 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 07:38:48 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Beam Dream review",
+  "secondary_keywords": [
+    "Beam sleep drink",
+    "Beam supplement review",
+    "sleep aid hot cocoa",
+    "best sleep supplements 2026",
+    "doe
+[04-Jun-2026 07:38:48 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 07:39:01 UTC] [DEBUG] Got response (9268 chars)
+[04-Jun-2026 07:39:01 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 07:39:01 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 07:41:01 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 07:41:06 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 07:41:06 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 07:41:06 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 07:41:09 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Beam Dream review",
+  "secondary_keywords": [
+    "Beam sleep drink",
+    "sleep supplement reviews",
+    "best sleep aids",
+    "Beam hot cocoa sleep",
+    "does Beam Dr
+[04-Jun-2026 07:41:09 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 07:41:18 UTC] [DEBUG] Got response (7617 chars)
+[04-Jun-2026 07:41:25 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 07:41:25 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 07:41:25 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 07:41:26 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Beam Dream review",
+  "secondary_keywords": [
+    "Beam sleep drink review",
+    "best sleep supplements",
+    "sleep aid hot cocoa",
+    "Beam Dream effectiveness",
+    
+[04-Jun-2026 07:41:26 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 07:41:36 UTC] [DEBUG] Got response (8648 chars)
+[04-Jun-2026 07:41:36 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 07:41:36 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 07:44:07 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 07:44:07 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 07:44:07 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 07:44:09 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "ProHealth longevity review",
+  "secondary_keywords": [
+    "ProHealth supplements",
+    "anti-aging supplement reviews",
+    "NAD+ supplements ProHealth",
+    "ProHealth 
+[04-Jun-2026 07:44:09 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 07:44:22 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 07:44:22 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 07:44:22 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 07:44:23 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "ProHealth longevity review",
+  "secondary_keywords": [
+    "ProHealth supplements",
+    "anti-aging supplement reviews",
+    "NAD+ supplements",
+    "legit longevity supp
+[04-Jun-2026 07:44:23 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 07:44:30 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 07:44:30 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 07:44:30 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 07:44:33 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "ProHealth longevity supplements review",
+  "secondary_keywords": [
+    "ProHealth anti-aging",
+    "NMN NAD+ supplements",
+    "best longevity supplements",
+    "ProHealt
+[04-Jun-2026 07:44:33 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 08:11:38 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 08:11:43 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 08:11:43 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 08:11:43 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 08:11:45 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "ProHealth longevity supplements review",
+  "secondary_keywords": [
+    "ProHealth anti-aging",
+    "NAD+ supplements review",
+    "legitimate anti-aging supplements",
+   
+[04-Jun-2026 08:11:45 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 08:11:53 UTC] [DEBUG] Got response (7942 chars)
+[04-Jun-2026 08:11:53 UTC] [DEBUG] Inserted 5 images into output
+[04-Jun-2026 08:11:54 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 08:13:34 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 08:24:38 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 08:24:38 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 08:24:38 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 08:24:40 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "RingConn Smart Ring Review",
+  "secondary_keywords": [
+    "best smart rings no subscription",
+    "RingConn vs Oura",
+    "smart ring battery life",
+    "RingConn featur
+[04-Jun-2026 08:24:40 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 08:24:51 UTC] [DEBUG] Got response (8501 chars)
+[04-Jun-2026 08:24:51 UTC] [DEBUG] Inserted 5 images into output
+[04-Jun-2026 08:25:00 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 08:25:00 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 08:25:00 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 08:25:01 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "RingConn smart ring review",
+  "secondary_keywords": [
+    "best smart ring no subscription",
+    "RingConn vs Oura",
+    "smart ring battery life",
+    "RingConn feature
+[04-Jun-2026 08:25:01 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 08:25:13 UTC] [DEBUG] Got response (9971 chars)
+[04-Jun-2026 08:25:13 UTC] [DEBUG] Inserted 5 images into output
+[04-Jun-2026 08:25:13 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 08:46:07 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 08:46:07 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 08:46:07 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 08:46:10 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "HiFiGo review",
+  "secondary_keywords": [
+    "best audiophile stores",
+    "Chinese IEMs retailers",
+    "buy audiophile gear online",
+    "HiFiGo customer experience",
+
+[04-Jun-2026 08:46:10 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 08:46:19 UTC] [DEBUG] Got response (8713 chars)
+[04-Jun-2026 08:46:19 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 08:46:19 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:05:31 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:05:31 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 09:05:31 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 09:05:32 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Do3D review",
+  "secondary_keywords": [
+    "3D print cosplay",
+    "cosplay STL files",
+    "Do3D alternatives",
+    "best cosplay 3D models",
+    "Mandalorian 3D print"
+[04-Jun-2026 09:05:32 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 09:05:44 UTC] [DEBUG] Got response (8672 chars)
+[04-Jun-2026 09:05:44 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 09:05:44 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:07:41 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:07:41 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 09:07:41 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 09:07:44 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Pavlok Collective review",
+  "secondary_keywords": [
+    "habit consistency problem",
+    "accountability platform",
+    "behavior change community",
+    "Pavlok app alte
+[04-Jun-2026 09:07:44 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 09:07:53 UTC] [DEBUG] Got response (7040 chars)
+[04-Jun-2026 09:07:53 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 09:08:03 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:08:03 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 09:08:03 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 09:08:05 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Pavlok Collective review",
+  "secondary_keywords": [
+    "habit accountability platform",
+    "behavior change community",
+    "Pavlok Collective scam",
+    "motivation v
+[04-Jun-2026 09:08:05 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 09:08:18 UTC] [DEBUG] Got response (10478 chars)
+[04-Jun-2026 09:08:18 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 09:08:18 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:11:42 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:11:42 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 09:11:42 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 09:11:43 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "VIPRE antivirus review",
+  "secondary_keywords": [
+    "VIPRE cybersecurity",
+    "best antivirus for consumers",
+    "VIPRE vs Bitdefender",
+    "VIPRE vs Norton",
+    "
+[04-Jun-2026 09:11:43 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 09:11:55 UTC] [DEBUG] Got response (8640 chars)
+[04-Jun-2026 09:11:55 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 09:11:55 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:14:32 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:14:32 UTC] [DEBUG] Found 5 images in input
+[04-Jun-2026 09:14:32 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 09:14:34 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "AUTO-VOX review",
+  "secondary_keywords": [
+    "backup camera review",
+    "wireless backup camera",
+    "parking assistance system",
+    "AUTO-VOX problems",
+    "vehic
+[04-Jun-2026 09:14:34 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 09:14:44 UTC] [DEBUG] Got response (9273 chars)
+[04-Jun-2026 09:14:44 UTC] [DEBUG] Inserted 5 images into output
+[04-Jun-2026 09:14:44 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:16:24 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:16:24 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 09:16:24 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 09:16:26 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Avis Germany review 2026",
+  "secondary_keywords": [
+    "Avis car rental Germany",
+    "Avis Germany customer experience",
+    "Best car rental Germany",
+    "Avis pros 
+[04-Jun-2026 09:16:26 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 09:16:37 UTC] [DEBUG] Got response (7792 chars)
+[04-Jun-2026 09:16:37 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 09:16:39 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:18:28 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:18:28 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 09:18:28 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 09:18:30 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Seat Covers Unlimited review",
+  "secondary_keywords": [
+    "custom seat covers",
+    "truck seat covers",
+    "best seat covers",
+    "seat cover durability",
+    "seat
+[04-Jun-2026 09:18:30 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 09:18:41 UTC] [DEBUG] Got response (9012 chars)
+[04-Jun-2026 09:18:41 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 09:18:50 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:18:50 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 09:18:50 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 09:18:52 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Seat Covers Unlimited review",
+  "secondary_keywords": [
+    "custom truck seat covers",
+    "best car seat covers",
+    "Seat Covers Unlimited quality",
+    "expensive s
+[04-Jun-2026 09:18:52 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 09:19:00 UTC] [DEBUG] Got response (7878 chars)
+[04-Jun-2026 09:19:00 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 09:19:00 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:21:30 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:21:30 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 09:21:30 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 09:21:32 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Engage Pickleball review",
+  "secondary_keywords": [
+    "best pickleball paddles",
+    "Engage pickleball paddles",
+    "Engage Pickleball brand",
+    "pickleball paddle
+[04-Jun-2026 09:21:32 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 09:21:42 UTC] [DEBUG] Got response (9096 chars)
+[04-Jun-2026 09:21:42 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 09:21:42 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:35:53 UTC] [ENV] Loaded .env file. Key present: YES
+[04-Jun-2026 09:35:53 UTC] [DEBUG] Found 4 images in input
+[04-Jun-2026 09:35:53 UTC] [DEBUG] Generating keywords...
+[04-Jun-2026 09:35:56 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "KittySpout cat fountain review",
+  "secondary_keywords": [
+    "cat water fountain benefits",
+    "cat dehydration symptoms",
+    "best cat water dispenser",
+    "KittySp
+[04-Jun-2026 09:35:56 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[04-Jun-2026 09:36:11 UTC] [DEBUG] Got response (12945 chars)
+[04-Jun-2026 09:36:11 UTC] [DEBUG] Inserted 4 images into output
+[04-Jun-2026 09:36:11 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 00:17:39 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:18:31 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:18:43 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:18:43 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:38:57 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:39:03 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:42:46 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:42:46 UTC] [DEBUG] Found 3 images in input
+[05-Jun-2026 06:42:46 UTC] [DEBUG] Generating keywords...
+[05-Jun-2026 06:42:48 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "italki review",
+  "secondary_keywords": [
+    "italki vs duolingo",
+    "best language learning app",
+    "italki cost",
+    "learn to speak a new language",
+    "italki 
+[05-Jun-2026 06:42:48 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[05-Jun-2026 06:43:03 UTC] [DEBUG] Got response (11962 chars)
+[05-Jun-2026 06:43:03 UTC] [DEBUG] Inserted 3 images into output
+[05-Jun-2026 06:43:03 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:44:53 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:44:53 UTC] [DEBUG] Found 4 images in input
+[05-Jun-2026 06:44:53 UTC] [DEBUG] Generating keywords...
+[05-Jun-2026 06:44:55 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "KittySpout cat fountain review",
+  "secondary_keywords": [
+    "cat water fountain benefits",
+    "cat dehydration symptoms",
+    "best cat water fountain",
+    "KittySpo
+[05-Jun-2026 06:44:55 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[05-Jun-2026 06:45:07 UTC] [DEBUG] Got response (10822 chars)
+[05-Jun-2026 06:45:07 UTC] [DEBUG] Inserted 4 images into output
+[05-Jun-2026 06:45:14 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:47:19 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:47:26 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:47:26 UTC] [DEBUG] Found 4 images in input
+[05-Jun-2026 06:47:26 UTC] [DEBUG] Generating keywords...
+[05-Jun-2026 06:47:28 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "GREATS sneakers review",
+  "secondary_keywords": [
+    "GREATS Royale quality",
+    "Steve Madden GREATS acquisition",
+    "GREATS vs Common Projects",
+    "affordable lu
+[05-Jun-2026 06:47:28 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[05-Jun-2026 06:47:31 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:47:31 UTC] [DEBUG] Found 5 images in input
+[05-Jun-2026 06:47:31 UTC] [DEBUG] Generating keywords...
+[05-Jun-2026 06:47:32 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Mars by GHC review",
+  "secondary_keywords": [
+    "Mars by GHC products",
+    "men's wellness supplements India",
+    "Good Health Company Mars",
+    "Mars by GHC effect
+[05-Jun-2026 06:47:32 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[05-Jun-2026 06:47:38 UTC] [DEBUG] Got response (7432 chars)
+[05-Jun-2026 06:47:38 UTC] [DEBUG] Inserted 4 images into output
+[05-Jun-2026 06:47:38 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:47:43 UTC] [DEBUG] Got response (10490 chars)
+[05-Jun-2026 06:47:43 UTC] [DEBUG] Inserted 5 images into output
+[05-Jun-2026 06:47:43 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:51:55 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:51:55 UTC] [DEBUG] Found 4 images in input
+[05-Jun-2026 06:51:55 UTC] [DEBUG] Generating keywords...
+[05-Jun-2026 06:51:57 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Jacob.de review",
+  "secondary_keywords": [
+    "Jacob.de trustworthiness",
+    "Jacob.de complaints",
+    "Jacob.de pricing",
+    "Is Jacob.de reliable",
+    "Jacob Elek
+[05-Jun-2026 06:51:57 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[05-Jun-2026 06:52:02 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:52:02 UTC] [DEBUG] Found 4 images in input
+[05-Jun-2026 06:52:02 UTC] [DEBUG] Generating keywords...
+[05-Jun-2026 06:52:03 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Beyond Yoga review",
+  "secondary_keywords": [
+    "Beyond Yoga leggings comfort",
+    "Beyond Yoga Spacedye fabric",
+    "Beyond Yoga vs Lululemon",
+    "is Beyond Yoga 
+[05-Jun-2026 06:52:03 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[05-Jun-2026 06:52:54 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:52:55 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:53:06 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:53:06 UTC] [DEBUG] Found 4 images in input
+[05-Jun-2026 06:53:06 UTC] [DEBUG] Generating keywords...
+[05-Jun-2026 06:53:07 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Jacob.de review",
+  "secondary_keywords": [
+    "Jacob Elektronik GmbH reviews",
+    "Jacob.de trustworthy",
+    "Jacob.de complaints",
+    "Jacob.de is it legit",
+    "J
+[05-Jun-2026 06:53:07 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[05-Jun-2026 06:53:10 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:53:10 UTC] [DEBUG] Found 4 images in input
+[05-Jun-2026 06:53:10 UTC] [DEBUG] Generating keywords...
+[05-Jun-2026 06:53:11 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Beyond Yoga review",
+  "secondary_keywords": [
+    "Beyond Yoga Spacedye fabric",
+    "Beyond Yoga vs Lululemon",
+    "comfortable activewear brands",
+    "Beyond Yoga le
+[05-Jun-2026 06:53:11 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[05-Jun-2026 06:53:18 UTC] [DEBUG] Got response (8681 chars)
+[05-Jun-2026 06:53:18 UTC] [DEBUG] Inserted 4 images into output
+[05-Jun-2026 06:53:18 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:53:23 UTC] [DEBUG] Got response (9864 chars)
+[05-Jun-2026 06:54:37 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:54:37 UTC] [DEBUG] Found 4 images in input
+[05-Jun-2026 06:54:37 UTC] [DEBUG] Generating keywords...
+[05-Jun-2026 06:54:39 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Beyond Yoga review",
+  "secondary_keywords": [
+    "Beyond Yoga leggings",
+    "Beyond Yoga Spacedye fabric",
+    "Beyond Yoga vs Lululemon",
+    "Beyond Yoga comfort",
+ 
+[05-Jun-2026 06:54:39 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[05-Jun-2026 06:54:47 UTC] [DEBUG] Got response (6915 chars)
+[05-Jun-2026 06:55:06 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:55:06 UTC] [DEBUG] Found 4 images in input
+[05-Jun-2026 06:55:06 UTC] [DEBUG] Generating keywords...
+[05-Jun-2026 06:55:08 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Beyond Yoga review",
+  "secondary_keywords": [
+    "Beyond Yoga leggings",
+    "Beyond Yoga Spacedye",
+    "Beyond Yoga vs Lululemon",
+    "comfortable activewear",
+    "
+[05-Jun-2026 06:55:08 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[05-Jun-2026 06:55:16 UTC] [DEBUG] Got response (7549 chars)
+[05-Jun-2026 06:55:24 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:55:28 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:55:28 UTC] [DEBUG] Found 4 images in input
+[05-Jun-2026 06:55:28 UTC] [DEBUG] Generating keywords...
+[05-Jun-2026 06:55:30 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Beyond Yoga review",
+  "secondary_keywords": [
+    "Beyond Yoga leggings comfort",
+    "Beyond Yoga vs Lululemon",
+    "Spacedye fabric review",
+    "Beyond Yoga athleisu
+[05-Jun-2026 06:55:30 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[05-Jun-2026 06:55:40 UTC] [DEBUG] Got response (7342 chars)
+[05-Jun-2026 06:55:40 UTC] [DEBUG] Inserted 4 images into output
+[05-Jun-2026 06:55:40 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:56:16 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 06:56:16 UTC] [DEBUG] Found 4 images in input
+[05-Jun-2026 06:56:16 UTC] [DEBUG] Generating keywords...
+[05-Jun-2026 06:56:17 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Mindvalley review 2024",
+  "secondary_keywords": [
+    "Mindvalley courses",
+    "Mindvalley pricing",
+    "self-improvement platforms",
+    "personal growth online",
+   
+[05-Jun-2026 06:56:17 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[05-Jun-2026 06:56:26 UTC] [DEBUG] Got response (9351 chars)
+[05-Jun-2026 06:56:26 UTC] [DEBUG] Inserted 4 images into output
+[05-Jun-2026 06:56:26 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 07:35:13 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 13:46:28 UTC] [ENV] Loaded .env file. Key present: YES
+[05-Jun-2026 17:37:10 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 00:40:51 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 00:40:52 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:03:53 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:03:53 UTC] [DEBUG] Found 4 images in input
+[06-Jun-2026 01:03:53 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 01:03:54 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Bliss & Bone review",
+  "secondary_keywords": [
+    "luxury wedding website",
+    "premium wedding website builder",
+    "Bliss and Bone vs Zola",
+    "custom wedding web
+[06-Jun-2026 01:03:54 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 01:04:03 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:04:03 UTC] [DEBUG] Found 4 images in input
+[06-Jun-2026 01:04:03 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 01:04:05 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Faceless.video review",
+  "secondary_keywords": [
+    "AI video generator",
+    "passive income AI",
+    "faceless YouTube automation",
+    "AI content creation platform"
+[06-Jun-2026 01:04:05 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 01:04:07 UTC] [DEBUG] Got response (10164 chars)
+[06-Jun-2026 01:04:07 UTC] [DEBUG] Inserted 4 images into output
+[06-Jun-2026 01:04:07 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:04:13 UTC] [DEBUG] Got response (8420 chars)
+[06-Jun-2026 01:04:13 UTC] [DEBUG] Inserted 4 images into output
+[06-Jun-2026 01:04:13 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:06:36 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:06:36 UTC] [DEBUG] Found 4 images in input
+[06-Jun-2026 01:06:36 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 01:06:38 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Chitu Systems review",
+  "secondary_keywords": [
+    "Chitu Systems 3D printing",
+    "resin 3D printing technology",
+    "CHITUBOX alternatives",
+    "best resin printer
+[06-Jun-2026 01:06:38 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 01:06:51 UTC] [DEBUG] Got response (9793 chars)
+[06-Jun-2026 01:06:51 UTC] [DEBUG] Inserted 4 images into output
+[06-Jun-2026 01:06:51 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:09:54 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:09:54 UTC] [DEBUG] Found 5 images in input
+[06-Jun-2026 01:09:54 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 01:09:56 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "TWOPAGES curtains review",
+  "secondary_keywords": [
+    "affordable custom curtains",
+    "linen drapes online",
+    "blackout curtains review",
+    "motorized window tr
+[06-Jun-2026 01:09:56 UTC] [DEBUG] Sending article (5887 chars) to rewrite...
+[06-Jun-2026 01:10:08 UTC] [DEBUG] Got response (9311 chars)
+[06-Jun-2026 01:10:08 UTC] [DEBUG] Inserted 5 images into output
+[06-Jun-2026 01:10:08 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:11:57 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:11:57 UTC] [DEBUG] Found 6 images in input
+[06-Jun-2026 01:11:57 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 01:11:59 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Hertz Mexico review",
+  "secondary_keywords": [
+    "car rental Mexico tips",
+    "renting car in Mexico vs US",
+    "Hertz Mexico insurance",
+    "Mexico rental car hidd
+[06-Jun-2026 01:11:59 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 01:12:07 UTC] [DEBUG] Got response (7149 chars)
+[06-Jun-2026 01:12:07 UTC] [DEBUG] Inserted 6 images into output
+[06-Jun-2026 01:12:12 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:14:14 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:14:14 UTC] [DEBUG] Found 2 images in input
+[06-Jun-2026 01:14:14 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 01:14:16 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Filterbaby review",
+  "secondary_keywords": [
+    "hard water skincare",
+    "water filter for skin",
+    "Filterbaby effectiveness",
+    "skincare problems hard water",
+
+[06-Jun-2026 01:14:16 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 01:14:26 UTC] [DEBUG] Got response (8738 chars)
+[06-Jun-2026 01:14:26 UTC] [DEBUG] Inserted 2 images into output
+[06-Jun-2026 01:14:30 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:16:36 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:16:36 UTC] [DEBUG] Found 6 images in input
+[06-Jun-2026 01:16:36 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 01:16:37 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Decarba clothing review",
+  "secondary_keywords": [
+    "Decarba quality",
+    "Decarba customer reviews",
+    "Decarba streetwear",
+    "Is Decarba legitimate",
+    "Dec
+[06-Jun-2026 01:16:37 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 01:16:45 UTC] [DEBUG] Got response (6830 chars)
+[06-Jun-2026 01:16:45 UTC] [DEBUG] Inserted 6 images into output
+[06-Jun-2026 01:16:45 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:19:11 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:19:11 UTC] [DEBUG] Found 6 images in input
+[06-Jun-2026 01:19:11 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 01:19:13 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Dowinx gaming chair review",
+  "secondary_keywords": [
+    "best gaming chair comfort",
+    "gaming chair with footrest",
+    "ergonomic gaming chair",
+    "Dowinx vs gam
+[06-Jun-2026 01:19:13 UTC] [DEBUG] Sending article (5014 chars) to rewrite...
+[06-Jun-2026 01:19:22 UTC] [DEBUG] Got response (8051 chars)
+[06-Jun-2026 01:19:22 UTC] [DEBUG] Inserted 6 images into output
+[06-Jun-2026 01:19:22 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:21:23 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:21:23 UTC] [DEBUG] Found 7 images in input
+[06-Jun-2026 01:21:23 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 01:21:25 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Expedia review",
+  "secondary_keywords": [
+    "Expedia travel booking",
+    "Expedia pros cons",
+    "Expedia platform features",
+    "is Expedia reliable"
+  ],
+  "keywo
+[06-Jun-2026 01:21:25 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 01:21:34 UTC] [DEBUG] Got response (8463 chars)
+[06-Jun-2026 01:21:34 UTC] [DEBUG] Inserted 7 images into output
+[06-Jun-2026 01:21:34 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:27:44 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:27:44 UTC] [DEBUG] Found 8 images in input
+[06-Jun-2026 01:27:44 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 01:27:46 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Cigman laser level review",
+  "secondary_keywords": [
+    "affordable laser tools",
+    "best budget laser level",
+    "Cigman distance meter",
+    "home improvement lase
+[06-Jun-2026 01:27:46 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 01:27:54 UTC] [DEBUG] Got response (7554 chars)
+[06-Jun-2026 01:27:54 UTC] [DEBUG] Inserted 8 images into output
+[06-Jun-2026 01:27:54 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:29:39 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:29:39 UTC] [DEBUG] Found 6 images in input
+[06-Jun-2026 01:29:39 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 01:29:41 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Snailax massager review",
+  "secondary_keywords": [
+    "Snailax massage cushion",
+    "portable massager for back pain",
+    "affordable home massage devices",
+    "Snai
+[06-Jun-2026 01:29:41 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 01:29:51 UTC] [DEBUG] Got response (9068 chars)
+[06-Jun-2026 01:29:51 UTC] [DEBUG] Inserted 6 images into output
+[06-Jun-2026 01:29:52 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:31:40 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:31:40 UTC] [DEBUG] Found 11 images in input
+[06-Jun-2026 01:31:40 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 01:31:42 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Talkpal AI review",
+  "secondary_keywords": [
+    "AI language learning app",
+    "language speaking practice AI",
+    "conversation practice app",
+    "Talkpal AI review
+[06-Jun-2026 01:31:42 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 01:31:51 UTC] [DEBUG] Got response (9042 chars)
+[06-Jun-2026 01:31:51 UTC] [DEBUG] Inserted 11 images into output
+[06-Jun-2026 01:31:51 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:33:02 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:33:02 UTC] [DEBUG] Found 15 images in input
+[06-Jun-2026 01:33:02 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 01:33:04 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "MELT Method review",
+  "secondary_keywords": [
+    "connective tissue hydration",
+    "nervous system regulation fitness",
+    "pain reduction exercise",
+    "mobility im
+[06-Jun-2026 01:33:04 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 01:33:12 UTC] [DEBUG] Got response (6799 chars)
+[06-Jun-2026 01:33:12 UTC] [DEBUG] Inserted 15 images into output
+[06-Jun-2026 01:33:12 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:38:06 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:38:06 UTC] [DEBUG] Found 18 images in input
+[06-Jun-2026 01:38:06 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 01:38:08 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Aniioki e-bike review",
+  "secondary_keywords": [
+    "powerful e-bikes",
+    "fat tire e-bikes",
+    "electric motorcycle style bike",
+    "Aniioki models",
+    "best hi
+[06-Jun-2026 01:38:08 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 01:39:27 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:39:29 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:39:50 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:39:50 UTC] [DEBUG] Found 18 images in input
+[06-Jun-2026 01:39:50 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 01:39:51 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Aniioki e-bike review",
+  "secondary_keywords": [
+    "powerful e-bikes",
+    "fat tire e-bikes",
+    "electric motorcycle style bikes",
+    "Aniioki bike models",
+    "h
+[06-Jun-2026 01:39:51 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 01:40:01 UTC] [DEBUG] Got response (8116 chars)
+[06-Jun-2026 01:40:01 UTC] [DEBUG] Inserted 18 images into output
+[06-Jun-2026 01:40:01 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:46:25 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:46:25 UTC] [DEBUG] Found 18 images in input
+[06-Jun-2026 01:46:25 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 01:46:26 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Vrbo review",
+  "secondary_keywords": [
+    "Vrbo vs Airbnb",
+    "Vrbo vacation rentals",
+    "Vrbo family travel",
+    "best vacation rental sites"
+  ],
+  "keyword_reas
+[06-Jun-2026 01:46:26 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 01:46:35 UTC] [DEBUG] Got response (8643 chars)
+[06-Jun-2026 01:46:35 UTC] [DEBUG] Inserted 18 images into output
+[06-Jun-2026 01:46:46 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 01:46:46 UTC] [DEBUG] Found 18 images in input
+[06-Jun-2026 01:46:46 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 01:46:48 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Vrbo review family travel",
+  "secondary_keywords": [
+    "Vrbo vs Airbnb",
+    "vacation rental platforms compared",
+    "best vacation rentals for families",
+    "Vrbo 
+[06-Jun-2026 01:46:48 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 01:46:58 UTC] [DEBUG] Got response (9874 chars)
+[06-Jun-2026 01:46:58 UTC] [DEBUG] Inserted 18 images into output
+[06-Jun-2026 01:46:59 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:16:29 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:16:30 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:16:43 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:16:43 UTC] [DEBUG] Found 18 images in input
+[06-Jun-2026 02:16:43 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 02:16:45 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Vrbo family travel review",
+  "secondary_keywords": [
+    "Vrbo group vacations",
+    "Vrbo vs Airbnb family",
+    "best vacation rental platforms families",
+    "honest 
+[06-Jun-2026 02:16:45 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 02:16:52 UTC] [DEBUG] Got response (7475 chars)
+[06-Jun-2026 02:16:54 UTC] [DEBUG] Inserted 18 images into output
+[06-Jun-2026 02:21:29 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:21:32 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:21:32 UTC] [DEBUG] Found 18 images in input
+[06-Jun-2026 02:21:32 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 02:21:34 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Vrbo family travel review",
+  "secondary_keywords": [
+    "Vrbo group vacations",
+    "Vrbo vs Airbnb for families",
+    "best vacation rental sites for groups",
+    "Vrb
+[06-Jun-2026 02:21:34 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 02:21:40 UTC] [DEBUG] Got response (7341 chars)
+[06-Jun-2026 02:21:42 UTC] [DEBUG] Inserted 18 images into output
+[06-Jun-2026 02:21:50 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:21:52 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:21:52 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:21:52 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:21:52 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:21:53 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:21:53 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:21:53 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:21:53 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:21:53 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:21:57 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:21:57 UTC] [DEBUG] Found 18 images in input
+[06-Jun-2026 02:21:57 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 02:21:59 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Vrbo family travel review",
+  "secondary_keywords": [
+    "Vrbo group vacations",
+    "Vrbo vs Airbnb for families",
+    "best vacation rental sites for groups",
+    "Vrb
+[06-Jun-2026 02:21:59 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 02:22:07 UTC] [DEBUG] Got response (6919 chars)
+[06-Jun-2026 02:22:09 UTC] [DEBUG] Inserted 18 images into output
+[06-Jun-2026 02:22:51 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:22:58 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:22:58 UTC] [DEBUG] Found 18 images in input
+[06-Jun-2026 02:22:58 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 02:23:00 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Vrbo family travel review",
+  "secondary_keywords": [
+    "Vrbo group vacations",
+    "Vrbo vs Airbnb for families",
+    "best vacation rental platforms family",
+    "Vrb
+[06-Jun-2026 02:23:00 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 02:23:07 UTC] [DEBUG] Got response (7104 chars)
+[06-Jun-2026 02:23:09 UTC] [DEBUG] Inserted 18 images into output
+[06-Jun-2026 02:23:09 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:25:59 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:26:02 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:26:02 UTC] [DEBUG] Found 18 images in input
+[06-Jun-2026 02:26:02 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 02:26:04 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Vrbo family travel review",
+  "secondary_keywords": [
+    "Vrbo group vacations",
+    "Vrbo vs Airbnb",
+    "vacation rental platforms",
+    "family vacation homes"
+  ],
+
+[06-Jun-2026 02:26:04 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 02:26:12 UTC] [DEBUG] Got response (8422 chars)
+[06-Jun-2026 02:26:14 UTC] [DEBUG] Inserted 18 images into output
+[06-Jun-2026 02:26:14 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:29:49 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:29:52 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:29:52 UTC] [DEBUG] Found 18 images in input
+[06-Jun-2026 02:29:52 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 02:29:53 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Vrbo family travel review",
+  "secondary_keywords": [
+    "Vrbo group vacations",
+    "Vrbo vs Airbnb family",
+    "Vrbo honest review",
+    "Vacation rental for families
+[06-Jun-2026 02:29:53 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 02:30:01 UTC] [DEBUG] Got response (7297 chars)
+[06-Jun-2026 02:30:03 UTC] [DEBUG] Inserted 18 images into output
+[06-Jun-2026 02:30:03 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:30:33 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:30:36 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:30:36 UTC] [DEBUG] Found 4 images in input
+[06-Jun-2026 02:30:36 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 02:30:38 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "JudaicaWebStore review",
+  "secondary_keywords": [
+    "buy Judaica online",
+    "authentic Israeli gifts",
+    "Jewish religious items",
+    "Judaica online store",
+    
+[06-Jun-2026 02:30:38 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 02:30:46 UTC] [DEBUG] Got response (7167 chars)
+[06-Jun-2026 02:40:45 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:40:48 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:40:48 UTC] [DEBUG] Found 4 images in input
+[06-Jun-2026 02:40:48 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 02:40:50 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Judaica WebStore review",
+  "secondary_keywords": [
+    "authentic Israeli Judaica",
+    "buy Jewish ceremonial items online",
+    "Judaica online store",
+    "JudaicaWeb
+[06-Jun-2026 02:40:50 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 02:40:58 UTC] [DEBUG] Got response (6147 chars)
+[06-Jun-2026 02:40:59 UTC] [DEBUG] Inserted 4 images into output
+[06-Jun-2026 02:40:59 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:42:49 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:42:51 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:42:51 UTC] [DEBUG] Found 4 images in input
+[06-Jun-2026 02:42:51 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 02:42:52 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "JudaicaWebStore review",
+  "secondary_keywords": [
+    "buy authentic Judaica online",
+    "Israeli Judaica store",
+    "Judaica gifts from Israel",
+    "religious Jewish
+[06-Jun-2026 02:42:52 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 02:42:59 UTC] [DEBUG] Got response (6721 chars)
+[06-Jun-2026 02:43:01 UTC] [DEBUG] Inserted 4 images into output
+[06-Jun-2026 02:43:01 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:46:47 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:46:50 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 02:46:50 UTC] [DEBUG] Found 4 images in input
+[06-Jun-2026 02:46:50 UTC] [DEBUG] Generating keywords...
+[06-Jun-2026 02:46:52 UTC] [DEBUG] Keywords response: ```json
+{
+  "focus_keyword": "Judaica WebStore review",
+  "secondary_keywords": [
+    "authentic Israeli Judaica",
+    "Judaica online store",
+    "Jewish gifts Holy Land",
+    "JudaicaWebStore legiti
+[06-Jun-2026 02:46:52 UTC] [DEBUG] Sending article (6000 chars) to rewrite...
+[06-Jun-2026 02:47:00 UTC] [DEBUG] Got response (6835 chars)
+[06-Jun-2026 02:47:01 UTC] [DEBUG] Inserted 4 images into output
+[06-Jun-2026 02:47:01 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:08:09 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:08:17 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:08:27 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:10:26 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:10:48 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:10:59 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:12:33 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:17:14 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:17:19 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:17:33 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:19:12 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:19:25 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:22:04 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:22:16 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:25:19 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:26:07 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:26:15 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:26:32 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:26:36 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:26:49 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:28:48 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:29:09 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:31:04 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:31:12 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:33:59 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:34:10 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:35:35 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:35:46 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:38:16 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 03:38:32 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 04:16:22 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 04:16:44 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 04:16:53 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 04:21:47 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 04:21:56 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 08:11:17 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 08:37:46 UTC] [ENV] Loaded .env file. Key present: YES
+[06-Jun-2026 11:05:50 UTC] [ENV] Loaded .env file. Key present: YES
+[07-Jun-2026 13:39:38 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:09:47 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:10:53 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:11:00 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:11:07 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:11:13 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:11:17 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:16:05 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:16:27 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:16:40 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:19:43 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:19:55 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:22:44 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:24:19 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:24:27 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:26:52 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:27:03 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:27:39 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:27:49 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:47:22 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 02:47:32 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:02:57 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:03:08 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:06:48 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:07:04 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:11:19 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:11:35 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:16:55 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:17:10 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:24:19 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:24:36 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:34:45 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:34:55 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:36:24 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:37:13 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:37:23 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:37:44 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:39:52 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:40:03 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:41:16 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:41:32 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:53:06 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 03:53:23 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:08:24 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:08:33 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:11:56 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:12:17 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:12:29 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:14:58 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:15:09 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:18:04 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:18:16 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:20:56 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:21:04 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:23:52 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:24:14 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:24:26 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:27:28 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:27:39 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:30:02 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 04:30:14 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:32:01 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:32:13 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:35:40 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:35:54 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:39:13 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:39:24 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:43:01 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:43:10 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:43:13 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:50:42 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:50:47 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:51:47 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:52:04 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:55:15 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:55:24 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:57:01 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:57:22 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:57:36 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:59:38 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 06:59:48 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:02:48 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:02:58 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:10:55 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:11:16 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:11:26 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:11:38 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:13:50 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:14:12 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:14:22 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:21:00 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:21:10 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:23:46 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:24:07 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:24:18 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:26:45 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:27:03 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:28:41 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:28:53 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:38:06 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:38:18 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:41:56 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:42:26 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:44:46 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:44:49 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:45:30 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:45:41 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:47:15 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:47:29 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:52:05 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:52:15 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:54:48 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 07:54:57 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 08:00:42 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 08:00:58 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 08:05:17 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 08:05:39 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 08:05:53 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 08:07:43 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 08:07:55 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 08:11:52 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 08:12:04 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 08:17:58 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 08:18:15 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 08:51:20 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 08:51:33 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 08:55:30 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 08:55:42 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:01:30 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:01:47 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:04:58 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:05:32 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:05:40 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:05:50 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:09:04 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:09:26 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:09:37 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:13:14 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:13:23 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:23:11 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:23:19 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:24:53 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:25:08 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:25:58 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:27:34 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:27:46 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:33:51 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:34:05 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:42:25 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:42:41 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:50:14 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:50:30 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:54:25 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:54:36 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:56:12 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:56:22 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:58:41 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 09:58:53 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 10:00:39 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 10:00:51 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 10:06:00 UTC] [ENV] Loaded .env file. Key present: YES
+[08-Jun-2026 10:06:15 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 00:50:45 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 00:51:20 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 00:51:42 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 00:51:54 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:01:17 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:01:29 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:08:02 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:08:33 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:08:36 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:08:41 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:10:06 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:10:22 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:13:04 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:13:18 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:15:36 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:15:49 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:18:48 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:19:38 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:19:53 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:24:08 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:24:24 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:28:30 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:30:24 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:30:31 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:30:44 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:37:27 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:37:43 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:40:30 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:40:42 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:46:01 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 01:46:15 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:14:48 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:15:02 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:19:42 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:19:52 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:23:29 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:23:44 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:26:42 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:27:00 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:47:43 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:48:33 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:51:20 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:51:29 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:51:40 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:53:27 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:53:37 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:55:20 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:55:30 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:57:35 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 02:57:46 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 03:01:16 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 03:01:38 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 03:01:49 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 03:05:42 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 03:05:52 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 03:09:38 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 03:09:47 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 03:13:45 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 03:13:53 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 03:21:15 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 03:21:25 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 03:27:31 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 03:27:54 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 03:28:06 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 05:24:46 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 06:42:57 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 06:43:09 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 06:46:44 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 06:46:57 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 06:51:21 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 06:51:31 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 06:54:06 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 06:54:21 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 06:56:14 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:00:26 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:00:33 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:00:41 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:03:32 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:03:43 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:06:11 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:06:21 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:08:16 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:08:27 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:11:14 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:11:24 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:13:10 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:13:17 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:17:36 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:17:47 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:21:07 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:21:21 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:23:45 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:23:58 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:27:44 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:27:56 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:32:58 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:33:11 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:35:05 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:35:26 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:35:41 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:38:30 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:38:41 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:41:31 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:41:39 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:45:37 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:45:50 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:48:32 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:48:44 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:51:23 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 07:51:32 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 08:02:26 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 08:02:38 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:04:58 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:05:09 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:10:58 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:11:16 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:15:42 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:15:52 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:17:41 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:18:05 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:20:06 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:20:19 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:23:40 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:23:58 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:25:37 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:25:52 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:28:27 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:28:49 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:28:59 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:35:24 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:35:35 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:38:23 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:38:45 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:38:56 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:44:49 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:46:44 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:15 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:15 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:15 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:16 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:30 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:37 UTC] [ENV] Loaded .env file. Key present: NO
+[09-Jun-2026 09:47:38 UTC] [ENV] Loaded .env file. Key present: NO
+[09-Jun-2026 09:47:38 UTC] [ENV] Loaded .env file. Key present: NO
+[09-Jun-2026 09:47:38 UTC] [ENV] Loaded .env file. Key present: NO
+[09-Jun-2026 09:47:43 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:43 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:43 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:44 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:44 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:44 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:44 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:44 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:45 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:45 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:45 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:47 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:47:57 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:48:30 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:48:35 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:48:47 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:51:05 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:51:15 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:54:52 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:55:04 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:58:25 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:58:46 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 09:58:55 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 10:01:02 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 10:01:11 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 10:03:16 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 10:03:23 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 10:09:51 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 10:10:00 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 10:12:05 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 10:12:21 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 10:14:31 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 10:14:53 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 10:15:05 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 10:17:02 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 10:19:04 UTC] [ENV] Loaded .env file. Key present: YES
+[09-Jun-2026 10:19:18 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 00:42:51 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 00:44:19 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 00:44:34 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 00:48:13 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 00:48:28 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 00:50:49 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 00:51:11 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 00:51:21 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 00:54:53 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 00:55:07 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 00:57:18 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 00:57:29 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 01:01:20 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 01:01:41 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 01:01:57 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 01:05:05 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 01:05:18 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 03:20:54 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 03:34:41 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 08:23:38 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 08:24:00 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 08:29:09 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 08:29:23 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 08:46:14 UTC] [ENV] Loaded .env file. Key present: YES
+[10-Jun-2026 08:46:33 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 00:37:39 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 00:39:36 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 00:39:58 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 00:40:07 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:05:56 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:06:15 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:06:26 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:06:41 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:07:56 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:08:07 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:10:47 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:11:00 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:16:07 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:16:22 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:20:08 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:33:08 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:33:23 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:33:35 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:39:44 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:39:56 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:41:16 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:41:28 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:43:49 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 01:43:59 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 02:15:08 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 02:15:20 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 02:17:14 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 02:17:24 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 02:22:14 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 02:22:21 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 02:55:17 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 02:55:26 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 02:59:56 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 03:00:02 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 03:32:35 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 03:32:56 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 03:33:06 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 03:44:19 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 03:44:27 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 04:22:32 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 04:22:40 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 04:26:06 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 04:26:15 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:32:32 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:32:40 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:34:47 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:34:57 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:37:29 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:37:44 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:40:14 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:40:22 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:43:22 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:43:30 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:46:14 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:46:21 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:50:45 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:51:00 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:54:06 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:54:23 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:56:35 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 06:56:51 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 07:01:17 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 07:01:26 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 08:01:35 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 08:01:57 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 08:02:06 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 08:02:14 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 08:02:23 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 08:25:44 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 08:25:52 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 08:28:26 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 08:28:35 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 09:21:36 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 09:21:45 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 09:25:19 UTC] [ENV] Loaded .env file. Key present: YES
+[11-Jun-2026 09:25:28 UTC] [ENV] Loaded .env file. Key present: YES
+[12-Jun-2026 01:25:15 UTC] [ENV] Loaded .env file. Key present: YES
+[12-Jun-2026 01:25:29 UTC] [ENV] Loaded .env file. Key present: YES
+[12-Jun-2026 01:25:51 UTC] [ENV] Loaded .env file. Key present: YES
+[12-Jun-2026 01:26:00 UTC] [ENV] Loaded .env file. Key present: YES
+[12-Jun-2026 01:29:03 UTC] [ENV] Loaded .env file. Key present: YES
+[12-Jun-2026 01:29:16 UTC] [ENV] Loaded .env file. Key present: YES
+[12-Jun-2026 02:45:03 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 00:40:16 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 00:43:09 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 00:43:24 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 00:45:35 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 00:47:43 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 00:56:31 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 00:56:43 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 01:47:04 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 01:47:15 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 01:52:24 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 01:52:32 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 01:55:29 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 01:55:39 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 02:02:11 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 02:02:23 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 02:05:52 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 02:06:03 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 02:08:45 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 02:09:01 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 02:15:44 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 02:16:05 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 02:16:15 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 02:45:42 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 02:45:51 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 02:48:17 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 02:48:26 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 02:51:04 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 02:51:13 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 02:54:16 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 02:54:27 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 03:03:25 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 03:03:33 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 03:05:23 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 03:05:31 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 03:07:29 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 03:07:42 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 03:09:42 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 03:09:55 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 03:11:24 UTC] [ENV] Loaded .env file. Key present: YES
+[13-Jun-2026 03:11:34 UTC] [ENV] Loaded .env file. Key present: YES
+[15-Jun-2026 08:31:24 UTC] [ENV] Loaded .env file. Key present: YES
+[16-Jun-2026 03:20:18 UTC] [ENV] Loaded .env file. Key present: YES
+[16-Jun-2026 08:15:04 UTC] [ENV] Loaded .env file. Key present: YES
+[18-Jun-2026 02:15:41 UTC] [ENV] Loaded .env file. Key present: YES
+[18-Jun-2026 03:33:37 UTC] [ENV] Loaded .env file. Key present: YES
+[19-Jun-2026 23:59:11 UTC] [ENV] Loaded .env file. Key present: YES
+[20-Jun-2026 00:00:55 UTC] [ENV] Loaded .env file. Key present: YES
+[20-Jun-2026 01:16:41 UTC] [ENV] Loaded .env file. Key present: YES
+[22-Jun-2026 02:14:41 UTC] [ENV] Loaded .env file. Key present: YES
+[22-Jun-2026 06:55:59 UTC] [ENV] Loaded .env file. Key present: YES
+[22-Jun-2026 09:30:53 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 03:05:39 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 03:06:02 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 03:06:12 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 03:18:46 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 03:24:55 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 03:46:01 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 03:46:12 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 03:52:01 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 03:52:23 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 03:52:32 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 03:54:21 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 03:54:32 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 04:01:52 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 04:02:02 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 04:05:36 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 07:53:54 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 07:54:30 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 07:54:37 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 07:54:44 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 07:54:56 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 07:57:54 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 07:58:15 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 07:58:25 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 08:00:09 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 08:00:22 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 08:57:29 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 08:57:39 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 08:58:29 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 08:58:39 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 09:00:52 UTC] [ENV] Loaded .env file. Key present: YES
+[23-Jun-2026 09:01:01 UTC] [ENV] Loaded .env file. Key present: YES
+[25-Jun-2026 14:18:46 UTC] [ENV] Loaded .env file. Key present: YES
+[25-Jun-2026 15:47:12 UTC] [ENV] Loaded .env file. Key present: YES
+[25-Jun-2026 15:47:54 UTC] [ENV] Loaded .env file. Key present: YES
+[25-Jun-2026 16:06:39 UTC] [ENV] Loaded .env file. Key present: YES
+[26-Jun-2026 00:02:20 UTC] [ENV] Loaded .env file. Key present: YES
+[26-Jun-2026 00:02:28 UTC] [ENV] Loaded .env file. Key present: YES
+[26-Jun-2026 09:36:05 UTC] [ENV] Loaded .env file. Key present: YES
+[26-Jun-2026 09:38:35 UTC] [ENV] Loaded .env file. Key present: YES
+[26-Jun-2026 23:51:00 UTC] [ENV] Loaded .env file. Key present: YES
+[28-Jun-2026 17:52:43 UTC] [ENV] Loaded .env file. Key present: YES
+[28-Jun-2026 17:52:44 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 00:49:38 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 00:49:46 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 00:50:05 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 00:50:10 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 00:50:15 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 00:50:17 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 00:55:36 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 00:55:42 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 00:55:42 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 00:55:49 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 00:57:39 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 00:57:47 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 00:59:34 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 00:59:41 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:01:25 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:01:33 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:03:49 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:03:58 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:05:49 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:06:10 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:06:19 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:07:38 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:07:45 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:09:21 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:09:28 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:11:08 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:11:17 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:15:18 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:15:29 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:17:18 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:17:25 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:19:06 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:19:13 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:21:04 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:21:11 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:44:07 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:44:10 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:44:15 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:44:18 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:49:27 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:49:33 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:49:36 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 01:49:40 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 02:56:46 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 02:59:33 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 02:59:35 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 02:59:48 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 02:59:55 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 02:59:57 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:00:03 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:06:13 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:06:21 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:08:03 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:08:12 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:10:25 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:10:35 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:13:43 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:13:53 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:18:55 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:19:00 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:19:03 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:19:13 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:20:53 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:21:02 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:23:37 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:23:45 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:25:41 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:26:03 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:26:13 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:34:33 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:34:44 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:35:45 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:35:54 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:36:47 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:36:53 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:39:44 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:39:53 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:42:45 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:42:53 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:44:23 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:44:31 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:46:14 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:46:21 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:47:52 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:48:01 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:49:49 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 03:49:58 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 04:00:19 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 04:00:29 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 04:04:15 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 04:04:25 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 06:37:09 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 06:37:17 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 06:39:21 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 06:39:34 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 06:41:07 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 06:41:15 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 06:47:29 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 06:47:39 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 06:47:45 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 06:47:53 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:02:46 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:02:54 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:05:26 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:05:34 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:08:58 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:09:06 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:11:26 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:11:33 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:13:16 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:13:25 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:16:35 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:17:02 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:19:40 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:19:52 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:19:54 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:20:09 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:20:26 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:20:40 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:20:46 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:20:52 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:20:54 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:21:01 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:22:29 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:22:37 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:24:16 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:24:27 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:25:40 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:25:50 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:27:35 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:27:41 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:29:08 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:29:17 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:30:48 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:31:02 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:32:28 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:32:47 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:34:19 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:34:26 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:49:56 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:50:04 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:52:23 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:52:31 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:53:51 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:54:01 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:55:54 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:56:01 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:57:45 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:57:53 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:59:16 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 07:59:25 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:01:02 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:01:25 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:01:32 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:06:24 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:06:30 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:08:06 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:08:10 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:08:59 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:09:06 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:10:43 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:10:52 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:12:14 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:12:22 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:13:47 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:13:54 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:16:04 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:16:19 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:26:43 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:26:52 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:46:52 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:47:00 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:48:39 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:48:46 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:51:01 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:51:10 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:53:42 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:53:56 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:55:24 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:55:32 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:56:21 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:56:28 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:57:48 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:57:56 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:59:33 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 08:59:42 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 09:01:13 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 09:01:21 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 09:02:59 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 09:03:07 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 09:06:31 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 09:06:53 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 09:07:00 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 09:08:22 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 09:08:29 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 09:11:25 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 10:12:58 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 10:13:13 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 10:13:29 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 10:13:35 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 10:13:41 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 10:13:43 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 10:13:49 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 10:22:24 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 18:28:48 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 21:50:06 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 22:40:13 UTC] [ENV] Loaded .env file. Key present: YES
+[29-Jun-2026 22:40:14 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:48:54 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:49:06 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:49:25 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:49:29 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:49:35 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:49:40 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:50:40 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:51:02 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:51:10 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:51:37 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:51:47 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:52:49 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:52:59 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:54:07 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:54:16 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:55:16 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:55:28 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:56:08 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:56:16 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:57:22 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:57:35 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:58:58 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 00:59:09 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:00:07 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:00:17 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:01:03 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:01:14 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:01:57 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:02:05 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:04:37 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:04:52 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:05:47 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:05:58 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:06:40 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:06:51 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:07:48 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:07:58 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:08:33 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:08:45 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:10:46 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:11:08 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:11:19 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:11:38 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:11:50 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:15:27 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:15:37 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:21:46 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:21:56 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:23:29 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:23:39 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:24:30 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:24:45 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:26:33 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:26:48 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:27:30 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:27:37 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:28:21 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:34:22 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:34:24 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:34:36 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:34:42 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:34:46 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:34:54 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:36:45 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:37:00 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:37:37 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:37:46 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:38:49 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:39:01 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:42:18 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:42:30 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:42:43 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:42:54 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:54:12 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:54:26 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:54:56 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:55:05 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:57:12 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:57:33 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:57:44 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:58:44 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:58:55 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:59:36 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 01:59:48 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:00:28 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:00:40 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:01:32 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:01:43 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:02:30 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:02:43 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:03:27 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:03:38 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:04:25 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:04:47 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:05:00 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:06:08 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:06:17 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:07:04 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:07:16 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:08:51 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:09:05 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:11:25 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:11:37 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:49:11 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:49:26 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:51:41 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:51:50 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:53:45 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:54:01 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:55:24 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:55:39 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:56:12 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:56:27 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 02:56:59 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 03:00:55 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 03:01:10 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 03:01:11 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 03:01:17 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 03:01:23 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 03:01:27 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 03:01:35 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 03:02:17 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 03:02:32 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 03:03:09 UTC] [ENV] Loaded .env file. Key present: YES
+[30-Jun-2026 03:03:24 UTC] [ENV] Loaded .env file. Key present: YES
+[01-Jul-2026 02:00:55 UTC] [ENV] Loaded .env file. Key present: YES
