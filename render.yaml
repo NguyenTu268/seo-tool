@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: seo-tool-api
+    env: php
+    plan: free
+    buildCommand: ""
+    startCommand: "php -S 0.0.0.0:$PORT -t ."
+    healthCheckPath: /api/test.php
+    envVars:
+      - key: OPENROUTER_API_KEY
+        sync: false
